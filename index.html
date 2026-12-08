@@ -1,4 +1,4 @@
-Facebook:Facebook.com/redkai67
+khách đông quá shop xỉu roi roblox của shop nè : redkai_GTSvie
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
 <head>
@@ -11,23 +11,21 @@ Facebook:Facebook.com/redkai67
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-base: #060913;
-      --bg-surface: #0c1222;
-      --bg-card: #0f1629;
+      --bg-base: #080a16;
+      --bg-surface: #0c1224;
+      --bg-card: #0e1426;
       --bg-card-hover: #141d36;
-      --bg-inset: #080d1a;
-      --line-subtle: rgba(148, 163, 184, 0.14);
-      --line-accent: rgba(249, 115, 22, 0.42);
+      --bg-inset: #070b18;
+      --border-card: #232b47;
       --grad-brand: linear-gradient(105deg, #ef4444 0%, #f97316 55%, #f59e0b 100%);
       --grad-teal: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
       --grad-violet: linear-gradient(135deg, #5b21b6 0%, #4338ca 100%);
+      --grad-emerald: linear-gradient(135deg, #10b981 0%, #059669 100%);
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --gold: #fbbf24;
       --amber: #f59e0b;
       --cyan: #38bdf8;
-      --emerald: #34d399;
-      --rose: #fb7185;
     }
 
     * {
@@ -40,13 +38,13 @@ Facebook:Facebook.com/redkai67
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background-color: var(--bg-base);
       background-image:
-        radial-gradient(ellipse 75% 45% at 88% 4%, rgba(124, 58, 237, 0.18), transparent 60%),
-        radial-gradient(ellipse 65% 40% at 10% 14%, rgba(239, 68, 68, 0.16), transparent 58%),
-        radial-gradient(ellipse 70% 45% at 65% 88%, rgba(249, 115, 22, 0.11), transparent 62%);
+        radial-gradient(ellipse 75% 45% at 88% 4%, rgba(124, 58, 237, 0.16), transparent 60%),
+        radial-gradient(ellipse 65% 40% at 10% 14%, rgba(239, 68, 68, 0.15), transparent 58%),
+        radial-gradient(ellipse 70% 45% at 65% 88%, rgba(249, 115, 22, 0.1), transparent 62%);
       color: var(--text-main);
       min-height: 100vh;
       line-height: 1.5;
-      padding-bottom: 96px;
+      padding-bottom: 100px;
       overflow-x: hidden;
     }
 
@@ -55,7 +53,7 @@ Facebook:Facebook.com/redkai67
       position: fixed;
       inset: 0;
       z-index: 999;
-      background: rgba(4, 6, 14, 0.92);
+      background: rgba(4, 6, 14, 0.93);
       backdrop-filter: blur(12px);
       display: flex;
       align-items: center;
@@ -70,12 +68,12 @@ Facebook:Facebook.com/redkai67
     .gate-card {
       width: 100%;
       max-width: 460px;
-      background: linear-gradient(180deg, rgba(20, 29, 54, 0.96), rgba(11, 17, 32, 0.98));
-      border: 1px solid rgba(251, 191, 36, 0.24);
+      background: linear-gradient(180deg, #131c36 0%, #0b1021 100%);
+      border: 1px solid var(--border-card);
       border-top: 3px solid #f97316;
       border-radius: 20px;
       padding: 24px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.78), 0 0 32px rgba(239, 68, 68, 0.14);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), 0 0 32px rgba(239, 68, 68, 0.14);
       animation: cardPop 0.22s ease-out;
     }
 
@@ -86,7 +84,7 @@ Facebook:Facebook.com/redkai67
 
     .robot-tile {
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       border-radius: 14px;
       padding: 14px 16px;
       display: flex;
@@ -99,7 +97,7 @@ Facebook:Facebook.com/redkai67
     }
 
     .robot-tile:hover {
-      border-color: rgba(251, 191, 36, 0.55);
+      border-color: rgba(251, 191, 36, 0.6);
       background: #0c1324;
     }
 
@@ -142,35 +140,36 @@ Facebook:Facebook.com/redkai67
       position: sticky;
       top: 0;
       z-index: 120;
-      background: rgba(6, 9, 19, 0.88);
+      background: rgba(8, 10, 22, 0.92);
       backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--line-subtle);
-      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-card);
+      padding: 10px 16px;
     }
 
     .top-container {
-      max-width: 980px;
+      max-width: 1000px;
       margin: 0 auto;
     }
 
-    .brand-logo-wrap {
-      width: 36px;
-      height: 36px;
-      border-radius: 11px;
-      background: var(--grad-brand);
+    .shield-avatar-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      box-shadow: 0 0 18px rgba(239, 68, 68, 0.36);
+      flex-shrink: 0;
+      background: #060811;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #ffffff;
-      box-shadow: 0 6px 18px rgba(239, 68, 68, 0.34);
-      flex-shrink: 0;
     }
 
     .lang-pill-group {
       display: inline-flex;
       align-items: center;
       background: var(--bg-surface);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       border-radius: 999px;
       padding: 3px;
     }
@@ -179,10 +178,10 @@ Facebook:Facebook.com/redkai67
       border: none;
       background: transparent;
       color: var(--text-muted);
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.04em;
-      padding: 5px 11px;
+      padding: 5px 10px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.18s;
@@ -195,13 +194,13 @@ Facebook:Facebook.com/redkai67
     }
 
     .action-chip {
-      background: var(--bg-surface);
-      border: 1px solid var(--line-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
       color: var(--text-main);
       height: 34px;
       padding: 0 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
@@ -215,7 +214,7 @@ Facebook:Facebook.com/redkai67
 
     .action-chip:hover {
       border-color: rgba(251, 191, 36, 0.55);
-      background: #131c33;
+      background: var(--bg-card-hover);
     }
 
     .action-chip.circle-help {
@@ -228,19 +227,45 @@ Facebook:Facebook.com/redkai67
       background: var(--grad-brand);
       border: none;
       color: #ffffff;
-      padding: 0 14px;
+      padding: 0 13px;
       box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
     }
 
     .action-chip.tiktok-chip:hover {
-      filter: brightness(1.06);
+      filter: brightness(1.07);
+    }
+
+    .action-chip.facebook-chip {
+      background: linear-gradient(135deg, #1877F2 0%, #2563EB 100%);
+      border: none;
+      color: #ffffff;
+      padding: 0 13px;
+      box-shadow: 0 4px 14px rgba(24, 119, 242, 0.38);
+    }
+
+    .action-chip.facebook-chip:hover {
+      filter: brightness(1.08);
+    }
+
+    .social-stack-col {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .social-stack-col .action-chip {
+      height: 28px;
+      padding: 0 12px;
+      font-size: 0.73rem;
+      justify-content: center;
+      width: 100%;
     }
 
     /* ==================== PILL PAGE SWITCHER ==================== */
     .pill-switcher {
       margin-top: 10px;
-      background: rgba(12, 18, 34, 0.95);
-      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
       border-radius: 999px;
       padding: 4px;
       display: flex;
@@ -285,7 +310,7 @@ Facebook:Facebook.com/redkai67
 
     /* ==================== MAIN CONTAINER & HERO CARD ==================== */
     .main-wrap {
-      max-width: 980px;
+      max-width: 1000px;
       margin: 18px auto 0;
       padding: 0 16px;
     }
@@ -307,13 +332,13 @@ Facebook:Facebook.com/redkai67
     .hero-panel {
       position: relative;
       background:
-        radial-gradient(circle at 86% 18%, rgba(139, 92, 246, 0.22), transparent 52%),
+        radial-gradient(circle at 86% 18%, rgba(139, 92, 246, 0.2), transparent 52%),
         radial-gradient(circle at 12% 85%, rgba(239, 68, 68, 0.16), transparent 48%),
-        linear-gradient(160deg, rgba(21, 29, 54, 0.94), rgba(11, 16, 31, 0.98));
-      border: 1px solid rgba(251, 191, 36, 0.24);
+        linear-gradient(160deg, #131c36 0%, #0b1021 100%);
+      border: 1px solid var(--border-card);
       border-radius: 22px;
       padding: 22px 20px;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.05);
       margin-bottom: 24px;
     }
 
@@ -361,7 +386,7 @@ Facebook:Facebook.com/redkai67
     .hero-desc {
       font-size: 0.92rem;
       color: var(--text-muted);
-      max-width: 660px;
+      max-width: 650px;
       margin-bottom: 18px;
     }
 
@@ -417,7 +442,7 @@ Facebook:Facebook.com/redkai67
     }
 
     .roman-tag {
-      min-width: 30px;
+      min-width: 32px;
       height: 28px;
       padding: 0 9px;
       border-radius: 8px;
@@ -439,7 +464,7 @@ Facebook:Facebook.com/redkai67
       color: var(--gold);
     }
 
-    /* ==================== HORIZONTAL MOBILE-FRIENDLY SERVICE CARDS ==================== */
+    /* ==================== SERVICE CARDS ==================== */
     .service-column {
       display: flex;
       flex-direction: column;
@@ -455,24 +480,31 @@ Facebook:Facebook.com/redkai67
     }
 
     .svc-row-card {
-      background: linear-gradient(180deg, rgba(16, 24, 46, 0.95), rgba(11, 17, 33, 0.98));
-      border: 1px solid var(--line-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
       border-radius: 18px;
       padding: 18px;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 14px;
-      transition: border-color 0.2s, transform 0.18s, background-color 0.2s;
+      transition: border-color 0.2s, transform 0.18s, background-color 0.2s, box-shadow 0.2s;
     }
 
     .svc-row-card:hover {
-      border-color: rgba(249, 115, 22, 0.45);
-      background: linear-gradient(180deg, rgba(21, 31, 59, 0.96), rgba(13, 20, 39, 0.98));
+      border-color: rgba(249, 115, 22, 0.48);
+      background: var(--bg-card-hover);
     }
 
     .svc-row-card.card-highlight {
-      border-color: rgba(251, 191, 36, 0.42);
+      border-color: rgba(251, 191, 36, 0.46);
       box-shadow: inset 0 1px 0 rgba(251, 191, 36, 0.14);
+    }
+
+    .svc-row-card.is-selected {
+      border-color: #10b981;
+      background: linear-gradient(160deg, rgba(16, 185, 129, 0.1) 0%, #0e1426 68%);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.32), 0 10px 26px rgba(16, 185, 129, 0.12);
     }
 
     .svc-main-line {
@@ -486,7 +518,7 @@ Facebook:Facebook.com/redkai67
       height: 48px;
       border-radius: 13px;
       background: rgba(14, 165, 233, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.24);
+      border: 1px solid rgba(56, 189, 248, 0.25);
       color: #38bdf8;
       display: flex;
       align-items: center;
@@ -513,7 +545,7 @@ Facebook:Facebook.com/redkai67
     }
 
     .svc-title-txt {
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       font-weight: 800;
       color: #ffffff;
       display: flex;
@@ -554,7 +586,7 @@ Facebook:Facebook.com/redkai67
 
     .stepper-bar {
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       border-radius: 12px;
       padding: 10px 12px;
       display: flex;
@@ -569,7 +601,7 @@ Facebook:Facebook.com/redkai67
       height: 30px;
       border-radius: 9px;
       background: var(--bg-card);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       color: #ffffff;
       font-weight: 800;
       display: inline-flex;
@@ -590,7 +622,7 @@ Facebook:Facebook.com/redkai67
       justify-content: space-between;
       gap: 12px;
       padding-top: 12px;
-      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
     }
 
     .price-caption {
@@ -621,9 +653,10 @@ Facebook:Facebook.com/redkai67
       color: var(--cyan);
     }
 
-    .add-to-cart-pill {
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.24);
+    /* TOGGLE SELECTION BUTTON */
+    .toggle-select-btn {
+      background: #141d36;
+      border: 1px solid var(--border-card);
       color: #f8fafc;
       padding: 9px 14px;
       border-radius: 12px;
@@ -637,11 +670,21 @@ Facebook:Facebook.com/redkai67
       white-space: nowrap;
     }
 
-    .add-to-cart-pill:hover {
-      background: var(--grad-brand);
+    .toggle-select-btn:hover {
+      border-color: rgba(251, 191, 36, 0.6);
+      background: #1a2646;
+    }
+
+    .toggle-select-btn.is-active {
+      background: var(--grad-emerald);
       border-color: transparent;
       color: #ffffff;
-      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.32);
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.36);
+    }
+
+    .toggle-select-btn.is-active:hover {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      box-shadow: 0 4px 14px rgba(239, 68, 68, 0.36);
     }
 
     .tier-row-3 {
@@ -652,27 +695,19 @@ Facebook:Facebook.com/redkai67
 
     .tier-pick-btn {
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       color: var(--gold);
       padding: 10px 8px;
       border-radius: 12px;
       font-size: 0.88rem;
       font-weight: 800;
-      cursor: pointer;
-      transition: all 0.18s;
     }
 
-    .tier-pick-btn:hover {
-      background: var(--grad-brand);
-      border-color: transparent;
-      color: #ffffff;
-    }
-
-    /* ==================== NOTICE & NOTE CALLOUTS ==================== */
+    /* ==================== CALLOUT BOXES ==================== */
     .callout-card {
       margin-top: 14px;
-      background: rgba(15, 22, 41, 0.92);
-      border: 1px solid var(--line-subtle);
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
       border-left: 4px solid var(--amber);
       border-radius: 16px;
       padding: 15px 16px;
@@ -693,20 +728,59 @@ Facebook:Facebook.com/redkai67
       color: #cbd5e1;
     }
 
-    /* ==================== CART & ORDER BUILDER ==================== */
-    .order-panel {
-      margin-top: 30px;
-      background: linear-gradient(180deg, rgba(17, 25, 48, 0.96), rgba(10, 15, 30, 0.98));
-      border: 1px solid rgba(251, 191, 36, 0.3);
+    /* ==================== SLIDE-UP CART DRAWER ==================== */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(4, 6, 14, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+    }
+
+    @media (min-width: 640px) {
+      .drawer-backdrop {
+        align-items: center;
+        padding: 16px;
+      }
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer-sheet {
+      width: 100%;
+      max-width: 580px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: linear-gradient(180deg, #111933 0%, #0b1021 100%);
+      border: 1px solid var(--border-card);
       border-top: 3px solid var(--gold);
-      border-radius: 20px;
-      padding: 20px;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      border-radius: 24px 24px 0 0;
+      padding: 20px 18px 24px;
+      box-shadow: 0 -16px 48px rgba(0, 0, 0, 0.85);
+      animation: drawerSlideUp 0.22s ease-out;
+    }
+
+    @media (min-width: 640px) {
+      .drawer-sheet {
+        border-radius: 22px;
+        padding: 24px;
+      }
+    }
+
+    @keyframes drawerSlideUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .cart-entry {
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       border-radius: 12px;
       padding: 11px 14px;
       display: flex;
@@ -722,7 +796,7 @@ Facebook:Facebook.com/redkai67
       margin-top: 8px;
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 520px) {
       .pay-choice-grid {
         grid-template-columns: 1fr;
       }
@@ -730,7 +804,7 @@ Facebook:Facebook.com/redkai67
 
     .pay-choice-btn {
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       color: var(--text-main);
       border-radius: 12px;
       padding: 10px 12px;
@@ -754,16 +828,16 @@ Facebook:Facebook.com/redkai67
       width: 100%;
       min-height: 145px;
       background: var(--bg-inset);
-      border: 1px solid var(--line-subtle);
+      border: 1px solid var(--border-card);
       border-radius: 14px;
       color: #f1f5f9;
       padding: 13px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       line-height: 1.5;
       resize: vertical;
     }
 
-    /* ==================== FLOATING BOTTOM BAR ==================== */
+    /* ==================== FLOATING BOTTOM DOCK ==================== */
     .floating-dock {
       position: fixed;
       bottom: 14px;
@@ -772,9 +846,9 @@ Facebook:Facebook.com/redkai67
       width: calc(100% - 24px);
       max-width: 640px;
       z-index: 110;
-      background: rgba(12, 18, 36, 0.95);
+      background: rgba(14, 20, 38, 0.95);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(251, 191, 36, 0.28);
+      border: 1px solid var(--border-card);
       border-radius: 16px;
       padding: 10px 14px;
       display: flex;
@@ -786,9 +860,9 @@ Facebook:Facebook.com/redkai67
 
     .toast-banner {
       position: fixed;
-      top: 76px;
+      top: 78px;
       right: 16px;
-      z-index: 200;
+      z-index: 300;
       background: #10b981;
       color: #052e16;
       font-weight: 800;
@@ -821,6 +895,9 @@ Facebook:Facebook.com/redkai67
     </symbol>
     <symbol id="ico-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+    </symbol>
+    <symbol id="ico-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
     </symbol>
     <symbol id="ico-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="5" r="3"/>
@@ -930,6 +1007,42 @@ Facebook:Facebook.com/redkai67
       <line x1="12" y1="19" x2="12" y2="5"/>
       <polyline points="5 12 12 5 19 12"/>
     </symbol>
+    <symbol id="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"/>
+      <line x1="6" y1="6" x2="18" y2="18"/>
+    </symbol>
+
+    <!-- CUSTOM NEON HEXAGONAL SHIELD LOGO WITH STYLIZED 'K' -->
+    <symbol id="redkai-shield-logo" viewBox="0 0 1000 1000">
+      <circle cx="500" cy="500" r="500" fill="#090d1c"/>
+      <circle cx="500" cy="500" r="468" fill="#111830" stroke="#ef4444" stroke-width="14"/>
+      <circle cx="500" cy="500" r="434" fill="none" stroke="#f59e0b" stroke-width="6" stroke-opacity="0.75"/>
+      <circle cx="500" cy="500" r="350" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-opacity="0.24" stroke-dasharray="16 12"/>
+      <line x1="150" y1="500" x2="850" y2="500" stroke="#ef4444" stroke-width="2" stroke-opacity="0.16"/>
+      <line x1="500" y1="150" x2="500" y2="850" stroke="#ef4444" stroke-width="2" stroke-opacity="0.16"/>
+
+      <!-- Crossed blades behind shield -->
+      <line x1="305" y1="265" x2="695" y2="635" stroke="#f59e0b" stroke-width="18" stroke-linecap="round" opacity="0.88"/>
+      <line x1="695" y1="265" x2="305" y2="635" stroke="#ef4444" stroke-width="18" stroke-linecap="round" opacity="0.88"/>
+
+      <!-- Central hexagonal shield -->
+      <polygon points="500,175 755,315 755,610 500,775 245,610 245,315" fill="#0b1022" stroke="#f59e0b" stroke-width="12"/>
+      <polygon points="500,202 728,328 728,592 500,742 272,592 272,328" fill="none" stroke="#ef4444" stroke-width="4" stroke-opacity="0.65"/>
+
+      <!-- Top diamond accent -->
+      <polygon points="500,232 532,268 500,304 468,268" fill="#f59e0b"/>
+
+      <!-- Stylized 'K' monogram -->
+      <rect x="382" y="324" width="64" height="286" rx="10" fill="#f8fafc"/>
+      <polygon points="452,462 568,324 636,324 508,472" fill="#ef4444"/>
+      <polygon points="462,462 642,610 568,610 452,502" fill="#f59e0b"/>
+
+      <!-- Brand plate -->
+      <rect x="235" y="646" width="530" height="86" rx="18" fill="#070a14" stroke="#f59e0b" stroke-width="6"/>
+      <text x="500" y="704" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="1.5">
+        <tspan fill="#ef4444">red</tspan><tspan fill="#f59e0b">KAI</tspan><tspan fill="#ffffff"> Rshop</tspan>
+      </text>
+    </symbol>
   </svg>
 
   <!-- ==================== TOAST NOTIFICATION ==================== -->
@@ -940,11 +1053,11 @@ Facebook:Facebook.com/redkai67
 
   <!-- ==================== 3-STEP ONBOARDING MODAL ==================== -->
   <div id="onboardingGate" class="gate-backdrop">
-    <!-- BƯỚC 1: XÁC MINH KHÔNG PHẢI ROBOT -->
+    <!-- STEP 1: ROBOT CHECK -->
     <div id="gateStepRobot" class="gate-card">
-      <div class="flex items-center gap-2.5 mb-3">
-        <div class="brand-logo-wrap">
-          <svg width="18" height="18"><use href="#ico-flame"/></svg>
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-amber-400/50 shrink-0">
+          <svg class="w-full h-full" viewBox="0 0 1000 1000"><use href="#redkai-shield-logo"/></svg>
         </div>
         <span class="font-black text-lg tracking-tight">
           <span class="text-red-500">redKAI</span> <span class="text-amber-400">Rshop</span>
@@ -973,11 +1086,11 @@ Facebook:Facebook.com/redkai67
       </button>
     </div>
 
-    <!-- BƯỚC 2: CHỌN NGÔN NGỮ (VIE / ENG) -->
+    <!-- STEP 2: LANGUAGE SELECTOR (VIE / ENG) -->
     <div id="gateStepLang" class="gate-card" style="display: none;">
-      <div class="flex items-center gap-2.5 mb-3">
-        <div class="brand-logo-wrap">
-          <svg width="18" height="18"><use href="#ico-flame"/></svg>
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-amber-400/50 shrink-0">
+          <svg class="w-full h-full" viewBox="0 0 1000 1000"><use href="#redkai-shield-logo"/></svg>
         </div>
         <span class="font-black text-lg tracking-tight">
           <span class="text-red-500">redKAI</span> <span class="text-amber-400">Rshop</span>
@@ -985,7 +1098,7 @@ Facebook:Facebook.com/redkai67
       </div>
 
       <h2 class="text-lg font-extrabold text-white mb-1">Chọn ngôn ngữ / Select Language</h2>
-      <p class="text-sm text-slate-400 mb-4">Hệ thống hiện chỉ hỗ trợ VIE và ENG.</p>
+      <p class="text-sm text-slate-400 mb-4">Hệ thống hỗ trợ Tiếng Việt (VIE) và English (ENG).</p>
 
       <div class="grid grid-cols-2 gap-3">
         <button class="py-3.5 px-4 rounded-2xl bg-slate-900/90 border border-slate-700/70 hover:border-amber-400 text-white font-extrabold text-sm flex items-center justify-center gap-2 cursor-pointer transition" onclick="handlePickLanguage('vi')">
@@ -999,11 +1112,11 @@ Facebook:Facebook.com/redkai67
       </div>
     </div>
 
-    <!-- BƯỚC 3: HỎI CÓ CẦN HƯỚNG DẪN KHÔNG -->
+    <!-- STEP 3: ASK IF GUIDE IS NEEDED -->
     <div id="gateStepAsk" class="gate-card" style="display: none;">
-      <div class="flex items-center gap-2.5 mb-3">
-        <div class="brand-logo-wrap">
-          <svg width="18" height="18"><use href="#ico-flame"/></svg>
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-11 h-11 rounded-full overflow-hidden border border-amber-400/50 shrink-0">
+          <svg class="w-full h-full" viewBox="0 0 1000 1000"><use href="#redkai-shield-logo"/></svg>
         </div>
         <span class="font-black text-lg tracking-tight">
           <span class="text-red-500">redKAI</span> <span class="text-amber-400">Rshop</span>
@@ -1019,7 +1132,7 @@ Facebook:Facebook.com/redkai67
       </div>
     </div>
 
-    <!-- NỘI DUNG HƯỚNG DẪN 5 BƯỚC -->
+    <!-- 5-STEP VISUAL GUIDE -->
     <div id="gateStepGuide" class="gate-card" style="display: none;">
       <div class="flex items-center justify-between gap-2 mb-3">
         <div class="flex items-center gap-2">
@@ -1041,39 +1154,49 @@ Facebook:Facebook.com/redkai67
   <header class="sticky-top">
     <div class="top-container">
       <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <!-- Brand & Custom SVG Logo -->
         <div class="flex items-center gap-2.5">
-          <div class="brand-logo-wrap">
-            <svg width="18" height="18"><use href="#ico-flame"/></svg>
+          <div class="shield-avatar-badge" aria-label="redKAI Rshop Logo">
+            <svg class="w-full h-full" viewBox="0 0 1000 1000"><use href="#redkai-shield-logo"/></svg>
           </div>
-          <span class="text-lg sm:text-xl font-black tracking-tight">
-            <span class="text-red-500">redKAI</span> <span class="text-amber-400">Rshop</span>
-          </span>
+          <div>
+            <span class="text-lg sm:text-xl font-black tracking-tight block leading-none">
+              <span class="text-red-500">redKAI</span> <span class="text-amber-400">Rshop</span>
+            </span>
+          </div>
         </div>
 
+        <!-- Right Controls: Language, Help, Order Drawer Trigger, Stacked Facebook & TikTok -->
         <div class="flex flex-wrap items-center gap-2">
           <div class="lang-pill-group" role="group" aria-label="Language switcher">
             <button id="pillLangVi" class="lang-pill-btn active" onclick="setAppLanguage('vi')">VIE</button>
             <button id="pillLangEn" class="lang-pill-btn" onclick="setAppLanguage('en')">ENG</button>
           </div>
 
-          <button class="action-chip circle-help" title="Hướng dẫn đặt đơn" onclick="showGuideModalDirectly()">
+          <button class="action-chip circle-help" title="Guide" onclick="showGuideModalDirectly()">
             <svg width="15" height="15"><use href="#ico-help"/></svg>
           </button>
 
-          <button class="action-chip" onclick="scrollToOrderSection()">
+          <button class="action-chip" onclick="openCartDrawer()">
             <svg width="15" height="15" class="text-amber-400"><use href="#ico-cart"/></svg>
             <span data-i18n="chip_order">Đơn</span> (<span id="headerCartCount">0</span>)
           </button>
 
-          <a href="https://www.tiktok.com/@levutientruong" target="_blank" rel="noopener" class="action-chip tiktok-chip">
-            <svg width="15" height="15"><use href="#ico-tiktok"/></svg>
-            <span>TikTok</span>
-          </a>
+          <div class="social-stack-col">
+            <a href="https://facebook.com/redkai67" target="_blank" rel="noopener noreferrer" class="action-chip facebook-chip">
+              <svg width="13" height="13"><use href="#ico-facebook"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="https://www.tiktok.com/@levutientruong" target="_blank" rel="noopener noreferrer" class="action-chip tiktok-chip">
+              <svg width="13" height="13"><use href="#ico-tiktok"/></svg>
+              <span>TikTok</span>
+            </a>
+          </div>
         </div>
       </div>
 
       <!-- 4 PILL PAGE TABS -->
-      <nav class="pill-switcher" aria-label="Danh mục dịch vụ">
+      <nav class="pill-switcher" aria-label="Service Categories">
         <button id="pillPage1" class="page-pill active" onclick="switchServicePage(1)">
           <svg width="15" height="15"><use href="#ico-anchor"/></svg>
           <span data-i18n="page_1">Blox Fruits</span>
@@ -1084,11 +1207,11 @@ Facebook:Facebook.com/redkai67
         </button>
         <button id="pillPage3" class="page-pill" onclick="switchServicePage(3)">
           <svg width="15" height="15"><use href="#ico-tree"/></svg>
-          <span data-i18n="page_3">99 Nights & Evade</span>
+          <span data-i18n="page_3">99 Nights &amp; Evade</span>
         </button>
         <button id="pillPage4" class="page-pill" onclick="switchServicePage(4)">
           <svg width="15" height="15"><use href="#ico-gift"/></svg>
-          <span data-i18n="page_4">Túi mù, VPN & Chơi chung</span>
+          <span data-i18n="page_4">Túi mù, VPN &amp; Chơi chung</span>
         </button>
       </nav>
     </div>
@@ -1097,7 +1220,7 @@ Facebook:Facebook.com/redkai67
   <!-- ==================== MAIN CONTENT ==================== -->
   <main class="main-wrap">
 
-    <!-- ==================== TRANG 1: BLOX FRUITS ==================== -->
+    <!-- ==================== PAGE 1: BLOX FRUITS ==================== -->
     <section id="servicePage1" class="page-panel active">
       <div class="hero-panel">
         <div class="hero-eyebrow">
@@ -1109,7 +1232,7 @@ Facebook:Facebook.com/redkai67
         </h1>
         <div class="hero-sub-badge" data-i18n="p1_subbadge">CÀY THUÊ – TÀI KHOẢN – DỊCH VỤ BLOX FRUITS</div>
         <p class="hero-desc" data-i18n="p1_desc">
-          Chọn các gói cày thuê Blox Fruits bên dưới hoặc chuyển nhanh sang các danh mục khác. Mọi dịch vụ được cộng tổng tiền tự động vào giỏ hàng.
+          Chọn các gói cày thuê Blox Fruits bên dưới hoặc chuyển nhanh sang các danh mục khác. Ấn 1 lần để chọn gói, ấn lại lần nữa nếu muốn bỏ chọn.
         </p>
         <div class="hero-stack-btns">
           <button class="stack-btn btn-fire" onclick="document.getElementById('bfSectionI').scrollIntoView({ behavior: 'smooth' })">
@@ -1118,11 +1241,11 @@ Facebook:Facebook.com/redkai67
           </button>
           <button class="stack-btn btn-teal" onclick="switchServicePage(3)">
             <svg width="16" height="16"><use href="#ico-tree"/></svg>
-            <span>99 Nights & Evade</span>
+            <span data-i18n="page_3">99 Nights &amp; Evade</span>
           </button>
           <button class="stack-btn btn-violet" onclick="switchServicePage(4)">
             <svg width="16" height="16"><use href="#ico-gift"/></svg>
-            <span data-i18n="btn_jump_p4">Túi mù, VPN & Chơi chung</span>
+            <span data-i18n="page_4">Túi mù, VPN &amp; Chơi chung</span>
           </button>
         </div>
       </div>
@@ -1134,12 +1257,12 @@ Facebook:Facebook.com/redkai67
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_lv1">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-chev-up"/></svg></div>
             <div>
-              <div class="svc-title-txt">Cày LV 1–1500</div>
-              <div class="svc-desc-txt">Cày cấp nhanh từ Sea 1 lên Sea 3</div>
+              <div class="svc-title-txt" data-i18n="bf_lv1_title">Cày LV 1–1500</div>
+              <div class="svc-desc-txt" data-i18n="bf_lv1_desc">Cày cấp nhanh từ Sea 1 lên Sea 3</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1147,19 +1270,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Cày LV 1–1500 (Sea 1 lên Sea 3)', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_lv1" onclick="toggleServiceSelection('bf_lv1', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_lv2">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-flame"/></svg></div>
             <div>
-              <div class="svc-title-txt">Cày LV 1500–3000</div>
-              <div class="svc-desc-txt">Cày cấp tốc độ cao tại Sea 3 (LV 1500–3000)</div>
+              <div class="svc-title-txt" data-i18n="bf_lv2_title">Cày LV 1500–3000</div>
+              <div class="svc-desc-txt" data-i18n="bf_lv2_desc">Cày cấp tốc độ cao tại Sea 3 (LV 1500–3000)</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1167,19 +1290,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Cày LV 1500–3000 (Sea 3)', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_lv2" onclick="toggleServiceSelection('bf_lv2', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_beli">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-coin"/></svg></div>
             <div>
-              <div class="svc-title-txt">10M Beli</div>
-              <div class="svc-desc-txt">Cày đủ 10.000.000 Beli an toàn</div>
+              <div class="svc-title-txt" data-i18n="bf_beli_title">10M Beli</div>
+              <div class="svc-desc-txt" data-i18n="bf_beli_desc">Cày đủ 10.000.000 Beli an toàn</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1187,19 +1310,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: 10M Beli', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_beli" onclick="toggleServiceSelection('bf_beli', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_frag">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
-              <div class="svc-title-txt">10K F</div>
-              <div class="svc-desc-txt">Cày đủ 10.000 Fragment</div>
+              <div class="svc-title-txt" data-i18n="bf_frag_title">10K F (Fragment)</div>
+              <div class="svc-desc-txt" data-i18n="bf_frag_desc">Cày đủ 10.000 Fragment</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1207,19 +1330,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: 10K F', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_frag" onclick="toggleServiceSelection('bf_frag', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_v3">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-dna"/></svg></div>
             <div>
-              <div class="svc-title-txt">Mọi tộc V1–V3</div>
-              <div class="svc-desc-txt">Hỗ trợ nâng cấp mọi tộc từ V1 lên V3</div>
+              <div class="svc-title-txt" data-i18n="bf_v3_title">Mọi tộc V1–V3</div>
+              <div class="svc-desc-txt" data-i18n="bf_v3_desc">Hỗ trợ nâng cấp mọi tộc từ V1 lên V3</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1227,19 +1350,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Mọi tộc V1–V3', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_v3" onclick="toggleServiceSelection('bf_v3', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_v4">
           <div class="svc-main-line">
             <div class="svc-icon-box violet"><svg width="22" height="22"><use href="#ico-crown"/></svg></div>
             <div>
-              <div class="svc-title-txt">Mọi tộc V3–V4</div>
-              <div class="svc-desc-txt">Hỗ trợ thức tỉnh và nâng cấp tộc V3 lên V4</div>
+              <div class="svc-title-txt" data-i18n="bf_v4_title">Mọi tộc V3–V4</div>
+              <div class="svc-desc-txt" data-i18n="bf_v4_desc">Hỗ trợ thức tỉnh và nâng cấp tộc V3 lên V4</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1247,19 +1370,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Mọi tộc V3–V4', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_v4" onclick="toggleServiceSelection('bf_v4', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_b10">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-crosshair"/></svg></div>
             <div>
-              <div class="svc-title-txt">Săn 10M Bounty</div>
-              <div class="svc-desc-txt">Cày săn Bounty đạt mốc 10M</div>
+              <div class="svc-title-txt" data-i18n="bf_b10_title">Săn 10M Bounty</div>
+              <div class="svc-desc-txt" data-i18n="bf_b10_desc">Cày săn Bounty đạt mốc 10M</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1267,19 +1390,22 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Săn 10M Bounty', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_b10" onclick="toggleServiceSelection('bf_b10', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="bf_b30">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-crown"/></svg></div>
             <div>
-              <div class="svc-title-txt">Lên 30M Bounty <span class="pill-tag-custom">30M MAX</span></div>
-              <div class="svc-desc-txt">Cày đạt mốc 30M Bounty</div>
+              <div class="svc-title-txt">
+                <span data-i18n="bf_b30_title">Lên 30M Bounty</span>
+                <span class="pill-tag-custom">VIP</span>
+              </div>
+              <div class="svc-desc-txt" data-i18n="bf_b30_desc">Cày đạt mốc tối đa 30M Bounty</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1287,19 +1413,19 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">80K</span> <span class="price-vnd-paren">(80.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Lên 30M Bounty', 80000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_b30" onclick="toggleServiceSelection('bf_b30', 80000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_levi">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-anchor"/></svg></div>
             <div>
-              <div class="svc-title-txt">Săn Levi 20 vảy</div>
-              <div class="svc-desc-txt">Săn Leviathan thu thập đủ 20 vảy</div>
+              <div class="svc-title-txt" data-i18n="bf_levi_title">Săn Levi 20 vảy</div>
+              <div class="svc-desc-txt" data-i18n="bf_levi_desc">Săn Leviathan thu thập đủ 20 vảy</div>
             </div>
           </div>
           <div class="svc-footer-line">
@@ -1307,9 +1433,9 @@ Facebook:Facebook.com/redkai67
               <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Săn Levi 20 vảy', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_levi" onclick="toggleServiceSelection('bf_levi', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1322,87 +1448,93 @@ Facebook:Facebook.com/redkai67
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="bf_sword">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-sword"/></svg></div>
             <div>
-              <div class="svc-title-txt">Cày kiếm <span class="pill-tag-custom">TÙY LOẠI</span></div>
-              <div class="svc-desc-txt">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
+              <div class="svc-title-txt">
+                <span data-i18n="bf_sword_title">Cày kiếm</span>
+                <span class="pill-tag-custom" data-i18n="tag_varies">TÙY LOẠI</span>
+              </div>
+              <div class="svc-desc-txt" data-i18n="bf_quote_desc">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Nhắn riêng để shop hỗ trợ</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Cày kiếm (Giá tùy loại - nhắn riêng hỗ trợ)', 0)">
+            <span class="price-quote-text" data-i18n="dm_for_quote">Nhắn riêng để shop hỗ trợ</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_sword" onclick="toggleServiceSelection('bf_sword', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_melee">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-zap"/></svg></div>
             <div>
-              <div class="svc-title-txt">Cày võ</div>
-              <div class="svc-desc-txt">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
+              <div class="svc-title-txt" data-i18n="bf_melee_title">Cày võ &amp; Full Thông Thạo</div>
+              <div class="svc-desc-txt" data-i18n="bf_quote_desc">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Nhắn riêng để shop hỗ trợ</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Cày võ (Giá tùy loại - nhắn riêng hỗ trợ)', 0)">
+            <span class="price-quote-text" data-i18n="dm_for_quote">Nhắn riêng để shop hỗ trợ</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_melee" onclick="toggleServiceSelection('bf_melee', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_awake">
           <div class="svc-main-line">
             <div class="svc-icon-box violet"><svg width="22" height="22"><use href="#ico-flame"/></svg></div>
             <div>
-              <div class="svc-title-txt">Thức tỉnh trái</div>
-              <div class="svc-desc-txt">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
+              <div class="svc-title-txt" data-i18n="bf_awake_title">Thức tỉnh trái</div>
+              <div class="svc-desc-txt" data-i18n="bf_quote_desc">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Nhắn riêng để shop hỗ trợ</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Thức tỉnh trái (Giá tùy loại - nhắn riêng hỗ trợ)', 0)">
+            <span class="price-quote-text" data-i18n="dm_for_quote">Nhắn riêng để shop hỗ trợ</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_awake" onclick="toggleServiceSelection('bf_awake', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="bf_mastery">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-crosshair"/></svg></div>
             <div>
-              <div class="svc-title-txt">Cày điểm thông thạo trái</div>
-              <div class="svc-desc-txt">Tùy loại trái, mức giá khác nhau (nhắn riêng để shop hỗ trợ)</div>
+              <div class="svc-title-txt" data-i18n="bf_mastery_title">Cày điểm thông thạo trái</div>
+              <div class="svc-desc-txt" data-i18n="bf_mastery_desc">Tùy loại trái, mức giá khác nhau (nhắn riêng để shop hỗ trợ)</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Tùy loại trái — Nhắn riêng</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Cày điểm thông thạo trái (Tùy loại trái, mức giá khác nhau)', 0)">
+            <span class="price-quote-text" data-i18n="dm_for_quote">Nhắn riêng để shop hỗ trợ</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_mastery" onclick="toggleServiceSelection('bf_mastery', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card card-highlight" style="grid-column: 1 / -1;" data-card-key="bf_ring">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
-              <div class="svc-title-txt">Raid nhẫn</div>
-              <div class="svc-desc-txt">Giá tùy loại (nhắn riêng để shop hỗ trợ)</div>
+              <div class="svc-title-txt">
+                <span data-i18n="bf_ring_title">Raid nhẫn</span>
+                <span class="pill-tag-custom" data-i18n="tag_need_boat">KHÁCH CẦN CÓ THUYỀN</span>
+              </div>
+              <div class="svc-desc-txt" data-i18n="bf_ring_desc">Lưu ý: Khách hàng cần tự chuẩn bị thuyền để hỗ trợ Raid nhẫn (nhắn riêng để shop báo giá)</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Nhắn riêng để shop hỗ trợ</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Blox Fruits: Raid nhẫn (Giá tùy loại - nhắn riêng hỗ trợ)', 0)">
+            <span class="price-quote-text" data-i18n="dm_for_quote">Nhắn riêng để shop hỗ trợ</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="bf_ring" onclick="toggleServiceSelection('bf_ring', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1411,151 +1543,158 @@ Facebook:Facebook.com/redkai67
       <!-- III. TRÁI ÁC QUỶ RƯƠNG -->
       <div class="section-head">
         <span class="roman-tag">III</span>
-        <h2>TRÁI ÁC QUỶ RƯƠNG</h2>
+        <h2 data-i18n="bf_sec_3">TRÁI ÁC QUỶ RƯƠNG</h2>
       </div>
       <div class="callout-card neutral-left">
         <span class="text-slate-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
-        <div>Hiện tại kho chưa đủ hàng, shop chưa hỗ trợ dịch vụ này.</div>
+        <div data-i18n="bf_chest_note">Hiện tại kho chưa đủ hàng, shop chưa hỗ trợ dịch vụ này.</div>
       </div>
     </section>
 
-    <!-- ==================== TRANG 2: STEAL AN EGG ==================== -->
+    <!-- ==================== PAGE 2: STEAL AN EGG ==================== -->
     <section id="servicePage2" class="page-panel">
       <div class="hero-panel">
         <div class="hero-eyebrow">
           <span class="hero-dot"></span>
-          <span>TRANG 2 • DỊCH VỤ STEAL AN EGG</span>
+          <span data-i18n="p2_eyebrow">TRANG 2 • DỊCH VỤ STEAL AN EGG</span>
         </div>
-        <h1 class="hero-title">
-          Cày acc <span class="text-amber-400">Steal an Egg</span>
+        <h1 class="hero-title" data-i18n="p2_title">
+          Cày acc Steal an Egg
         </h1>
-        <div class="hero-sub-badge">TREO SPEED • CHỢ ĐEN • NGÔI SAO • SỰ KIỆN • INDEX</div>
-        <p class="hero-desc">
+        <div class="hero-sub-badge" data-i18n="p2_subbadge">TREO SPEED • CHỢ ĐEN • NGÔI SAO • SỰ KIỆN • INDEX</div>
+        <p class="hero-desc" data-i18n="p2_desc">
           Dịch vụ cày tài khoản Steal an Egg với mức giá rõ ràng cho từng gói treo và báo giá riêng cho sự kiện hoặc loại gậy Index.
         </p>
       </div>
 
       <div class="section-head">
         <span class="roman-tag">I</span>
-        <h2>CÀY ACC STEAL AN EGG</h2>
+        <h2 data-i18n="sae_sec_1">CÀY ACC STEAL AN EGG</h2>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="sae_speed">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-zap"/></svg></div>
             <div>
-              <div class="svc-title-txt">Treo Speed mỗi 100B</div>
-              <div class="svc-desc-txt">20K / mỗi 100B (tùy loại máy chạy giá sẽ đổi)</div>
+              <div class="svc-title-txt" data-i18n="sae_speed_title">Treo Speed mỗi 100B</div>
+              <div class="svc-desc-txt" data-i18n="sae_speed_desc">20K / mỗi 100B (tùy loại máy chạy giá sẽ đổi)</div>
             </div>
           </div>
           <div class="stepper-bar">
-            <span class="text-slate-300">Mức Speed: <strong id="speedMultLabel" class="text-amber-400">100B</strong></span>
+            <span class="text-slate-300"><span data-i18n="speed_lvl_lbl">Mức Speed:</span> <strong id="speedMultLabel" class="text-amber-400">100B</strong></span>
             <div class="flex items-center gap-2">
-              <button class="stepper-btn" onclick="adjustSpeedMult(-1)">-</button>
-              <button class="stepper-btn" onclick="adjustSpeedMult(1)">+</button>
+              <button type="button" class="stepper-btn" onclick="adjustSpeedMult(-1)">-</button>
+              <button type="button" class="stepper-btn" onclick="adjustSpeedMult(1)">+</button>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span id="speedMultPrice" class="price-big">20K</span> <span id="speedMultVnd" class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addSpeedMultToCart()">
+            <button type="button" class="toggle-select-btn" data-toggle-key="sae_speed" onclick="toggleSpeedMultSelection()">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="sae_bm">
           <div class="svc-main-line">
             <div class="svc-icon-box violet"><svg width="22" height="22"><use href="#ico-gift"/></svg></div>
             <div>
-              <div class="svc-title-txt">Treo chợ đen</div>
-              <div class="svc-desc-txt">Steal an Egg — Dịch vụ treo chợ đen</div>
+              <div class="svc-title-txt" data-i18n="sae_bm_title">Treo chợ đen</div>
+              <div class="svc-desc-txt" data-i18n="sae_bm_desc">Steal an Egg — Dịch vụ treo chợ đen</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Steal an Egg: Treo chợ đen', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="sae_bm" onclick="toggleServiceSelection('sae_bm', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="sae_star">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
-              <div class="svc-title-txt">Treo ngôi sao</div>
-              <div class="svc-desc-txt">Steal an Egg — Dịch vụ treo ngôi sao</div>
+              <div class="svc-title-txt" data-i18n="sae_star_title">Treo ngôi sao</div>
+              <div class="svc-desc-txt" data-i18n="sae_star_desc">Steal an Egg — Dịch vụ treo ngôi sao</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Steal an Egg: Treo ngôi sao', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="sae_star" onclick="toggleServiceSelection('sae_star', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
+      </div>
 
-        <div class="svc-row-card">
+      <div class="section-head">
+        <span class="roman-tag">II</span>
+        <h2 data-i18n="sae_sec_2">FARM SỰ KIỆN &amp; INDEX (BÁO GIÁ RIÊNG)</h2>
+      </div>
+
+      <div class="service-column two-col-desktop">
+        <div class="svc-row-card" data-card-key="sae_event">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-flame"/></svg></div>
             <div>
-              <div class="svc-title-txt">Farm điểm sự kiện (tùy sự kiện)</div>
-              <div class="svc-desc-txt">Giá khác nhau theo từng sự kiện</div>
+              <div class="svc-title-txt" data-i18n="sae_event_title">Farm điểm sự kiện (tùy sự kiện)</div>
+              <div class="svc-desc-txt" data-i18n="sae_event_desc">Giá khác nhau theo từng sự kiện</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Giá khác nhau</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Steal an Egg: Farm điểm sự kiện (tùy sự kiện - giá khác nhau)', 0)">
+            <span class="price-quote-text" data-i18n="sae_event_price">Giá khác nhau</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="sae_event" onclick="toggleServiceSelection('sae_event', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="sae_index">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-sword"/></svg></div>
             <div>
-              <div class="svc-title-txt">Farm Index</div>
-              <div class="svc-desc-txt">Tùy loại gậy</div>
+              <div class="svc-title-txt" data-i18n="sae_index_title">Farm Index</div>
+              <div class="svc-desc-txt" data-i18n="sae_index_desc">Tùy loại gậy</div>
             </div>
           </div>
           <div class="svc-footer-line">
-            <span class="price-quote-text">Tùy loại gậy</span>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Steal an Egg: Farm Index (tùy loại gậy)', 0)">
+            <span class="price-quote-text" data-i18n="sae_index_price">Tùy loại gậy</span>
+            <button type="button" class="toggle-select-btn" data-toggle-key="sae_index" onclick="toggleServiceSelection('sae_index', 0)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== TRANG 3: 99 NIGHTS & EVADE ==================== -->
+    <!-- ==================== PAGE 3: 99 NIGHTS & EVADE ==================== -->
     <section id="servicePage3" class="page-panel">
       <div class="hero-panel">
         <div class="hero-eyebrow">
           <span class="hero-dot"></span>
-          <span>TRANG 3 • 99 NIGHTS IN THE FOREST & EVADE</span>
+          <span data-i18n="p3_eyebrow">TRANG 3 • 99 NIGHTS IN THE FOREST &amp; EVADE</span>
         </div>
         <h1 class="hero-title">
-          99 Nights & <span class="text-amber-400">Evade</span>
+          99 Nights &amp; <span class="text-amber-400">Evade</span>
         </h1>
-        <div class="hero-sub-badge">CÀY DAYS • KIM CƯƠNG • CHUỖI WIN • CẤP ĐỘ • CASH</div>
-        <p class="hero-desc">
+        <div class="hero-sub-badge" data-i18n="p3_subbadge">CÀY DAYS • KIM CƯƠNG • CHUỖI WIN • CẤP ĐỘ • CASH</div>
+        <p class="hero-desc" data-i18n="p3_desc">
           Bảng giá chi tiết dịch vụ cày thuê 99 Nights in the Forest và Evade, có bộ tăng giảm bội số gói tự động tính tiền.
         </p>
       </div>
@@ -1563,96 +1702,96 @@ Facebook:Facebook.com/redkai67
       <!-- 99 NIGHTS IN THE FOREST -->
       <div class="section-head">
         <span class="roman-tag">99</span>
-        <h2>DỊCH VỤ 99 NIGHTS IN THE FOREST</h2>
+        <h2 data-i18n="nn_sec_title">DỊCH VỤ 99 NIGHTS IN THE FOREST</h2>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="nn_days">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-tree"/></svg></div>
             <div>
-              <div class="svc-title-txt">I. Cày ngày (Days)</div>
-              <div class="svc-desc-txt">100 Days: 20.000 VNĐ • 200 Days: 40.000 VNĐ • 300 Days: 60.000 VNĐ. Mỗi 100 Days cộng thêm 20.000 VNĐ.</div>
+              <div class="svc-title-txt" data-i18n="nn_days_title">I. Cày ngày (Days)</div>
+              <div class="svc-desc-txt" data-i18n="nn_days_desc">100 Days: 20.000 VNĐ • 200 Days: 40.000 VNĐ • 300 Days: 60.000 VNĐ. Mỗi 100 Days cộng thêm 20.000 VNĐ.</div>
             </div>
           </div>
           <div class="stepper-bar">
-            <span class="text-slate-300">Gói: <strong id="daysLabel" class="text-amber-400">100 Days</strong></span>
+            <span class="text-slate-300"><span data-i18n="pkg_lbl">Gói:</span> <strong id="daysLabel" class="text-amber-400">100 Days</strong></span>
             <div class="flex items-center gap-2">
-              <button class="stepper-btn" onclick="adjustDaysMult(-1)">-</button>
-              <button class="stepper-btn" onclick="adjustDaysMult(1)">+</button>
+              <button type="button" class="stepper-btn" onclick="adjustDaysMult(-1)">-</button>
+              <button type="button" class="stepper-btn" onclick="adjustDaysMult(1)">+</button>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span id="daysPriceText" class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addDaysMultToCart()">
+            <button type="button" class="toggle-select-btn" data-toggle-key="nn_days" onclick="toggleDaysMultSelection()">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="nn_d50">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
-              <div class="svc-title-txt">II. Cày kim cương (Diamonds) — 50 Kim cương</div>
+              <div class="svc-title-txt" data-i18n="nn_d50_title">II. Cày kim cương (Diamonds) — 50 Kim cương</div>
               <div class="svc-desc-txt">99 Nights in the Forest</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('99 Nights in the Forest: 50 Kim cương', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="nn_d50" onclick="toggleServiceSelection('nn_d50', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="nn_d100">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
-              <div class="svc-title-txt">II. Cày kim cương (Diamonds) — 100 Kim cương</div>
+              <div class="svc-title-txt" data-i18n="nn_d100_title">II. Cày kim cương (Diamonds) — 100 Kim cương</div>
               <div class="svc-desc-txt">99 Nights in the Forest</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">40.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('99 Nights in the Forest: 100 Kim cương', 40000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="nn_d100" onclick="toggleServiceSelection('nn_d100', 40000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="nn_d150">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-gem"/></svg></div>
             <div>
               <div class="svc-title-txt">
-                II. Cày kim cương (Diamonds) — 150 Kim cương
-                <span class="pill-tag-success">SIÊU ƯU ĐÃI</span>
+                <span data-i18n="nn_d150_title">II. Cày kim cương (Diamonds) — 150 Kim cương</span>
+                <span class="pill-tag-success" data-i18n="tag_best_deal">SIÊU ƯU ĐÃI</span>
               </div>
               <div class="svc-desc-txt">99 Nights in the Forest</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">50.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('99 Nights in the Forest: 150 Kim cương (SIÊU ƯU ĐÃI)', 50000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="nn_d150" onclick="toggleServiceSelection('nn_d150', 50000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1661,128 +1800,128 @@ Facebook:Facebook.com/redkai67
       <div class="callout-card">
         <span class="text-amber-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
         <div>
-          <strong class="block mb-1">LƯU Ý (99 NIGHTS IN THE FOREST)</strong>
-          Thời gian hoàn thành dịch vụ có thể khá lâu vì shop hiện chỉ có 1 người cày, đồng thời người cày còn phải đi học. Mong khách hàng thông cảm và kiên nhẫn chờ đợi. Shop sẽ cố gắng hoàn thành đơn hàng trong khả năng sớm nhất!
+          <strong class="block mb-1" data-i18n="nn_note_head">LƯU Ý (99 NIGHTS IN THE FOREST)</strong>
+          <span data-i18n="nn_note_body">Thời gian hoàn thành dịch vụ có thể khá lâu vì shop hiện chỉ có 1 người cày, đồng thời người cày còn phải đi học. Mong khách hàng thông cảm và kiên nhẫn chờ đợi. Shop sẽ cố gắng hoàn thành đơn hàng trong khả năng sớm nhất!</span>
         </div>
       </div>
 
       <!-- EVADE -->
       <div class="section-head" style="margin-top: 28px;">
         <span class="roman-tag">EV</span>
-        <h2>DỊCH VỤ EVADE</h2>
+        <h2 data-i18n="ev_sec_title">DỊCH VỤ EVADE</h2>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="ev_win">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-crown"/></svg></div>
             <div>
-              <div class="svc-title-txt">I. Cày chuỗi Win</div>
-              <div class="svc-desc-txt">50 chuỗi Win: 20.000 VNĐ • 100 chuỗi Win: 40.000 VNĐ • 150 chuỗi Win: 60.000 VNĐ. Mỗi 50 chuỗi Win cộng thêm 20.000 VNĐ.</div>
+              <div class="svc-title-txt" data-i18n="ev_win_title">I. Cày chuỗi Win</div>
+              <div class="svc-desc-txt" data-i18n="ev_win_desc">50 chuỗi Win: 20.000 VNĐ • 100 chuỗi Win: 40.000 VNĐ • 150 chuỗi Win: 60.000 VNĐ. Mỗi 50 chuỗi Win cộng thêm 20.000 VNĐ.</div>
             </div>
           </div>
           <div class="stepper-bar">
-            <span class="text-slate-300">Gói: <strong id="winLabel" class="text-amber-400">50 chuỗi Win</strong></span>
+            <span class="text-slate-300"><span data-i18n="pkg_lbl">Gói:</span> <strong id="winLabel" class="text-amber-400">50 chuỗi Win</strong></span>
             <div class="flex items-center gap-2">
-              <button class="stepper-btn" onclick="adjustWinMult(-1)">-</button>
-              <button class="stepper-btn" onclick="adjustWinMult(1)">+</button>
+              <button type="button" class="stepper-btn" onclick="adjustWinMult(-1)">-</button>
+              <button type="button" class="stepper-btn" onclick="adjustWinMult(1)">+</button>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span id="winPriceText" class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addWinMultToCart()">
+            <button type="button" class="toggle-select-btn" data-toggle-key="ev_win" onclick="toggleWinMultSelection()">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="ev_lv1">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-chev-up"/></svg></div>
             <div>
-              <div class="svc-title-txt">II. Cày cấp độ (Level) — Level 1 -&gt; 50</div>
-              <div class="svc-desc-txt">Evade — Cày cấp độ</div>
+              <div class="svc-title-txt" data-i18n="ev_lv1_title">II. Cày cấp độ (Level) — Level 1 -&gt; 50</div>
+              <div class="svc-desc-txt" data-i18n="ev_lv_desc">Evade — Cày cấp độ</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Evade: Level 1 -> 50', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="ev_lv1" onclick="toggleServiceSelection('ev_lv1', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="ev_lv2">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-chev-up"/></svg></div>
             <div>
-              <div class="svc-title-txt">II. Cày cấp độ (Level) — Level 50 -&gt; 80</div>
-              <div class="svc-desc-txt">Evade — Cày cấp độ</div>
+              <div class="svc-title-txt" data-i18n="ev_lv2_title">II. Cày cấp độ (Level) — Level 50 -&gt; 80</div>
+              <div class="svc-desc-txt" data-i18n="ev_lv_desc">Evade — Cày cấp độ</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Evade: Level 50 -> 80', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="ev_lv2" onclick="toggleServiceSelection('ev_lv2', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="ev_lv3">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-chev-up"/></svg></div>
             <div>
-              <div class="svc-title-txt">II. Cày cấp độ (Level) — Level 80 -&gt; 100</div>
-              <div class="svc-desc-txt">Evade — Cày cấp độ</div>
+              <div class="svc-title-txt" data-i18n="ev_lv3_title">II. Cày cấp độ (Level) — Level 80 -&gt; 100</div>
+              <div class="svc-desc-txt" data-i18n="ev_lv_desc">Evade — Cày cấp độ</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Evade: Level 80 -> 100', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="ev_lv3" onclick="toggleServiceSelection('ev_lv3', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="ev_cash">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-coin"/></svg></div>
             <div>
-              <div class="svc-title-txt">III. Cày tiền (Cash)</div>
-              <div class="svc-desc-txt">10.000 Cash: 20.000 VNĐ • 20.000 Cash: 40.000 VNĐ • 30.000 Cash: 60.000 VNĐ. Mỗi 10.000 Cash cộng thêm 20.000 VNĐ.</div>
+              <div class="svc-title-txt" data-i18n="ev_cash_title">III. Cày tiền (Cash)</div>
+              <div class="svc-desc-txt" data-i18n="ev_cash_desc">10.000 Cash: 20.000 VNĐ • 20.000 Cash: 40.000 VNĐ • 30.000 Cash: 60.000 VNĐ. Mỗi 10.000 Cash cộng thêm 20.000 VNĐ.</div>
             </div>
           </div>
           <div class="stepper-bar">
-            <span class="text-slate-300">Gói: <strong id="cashLabel" class="text-amber-400">10.000 Cash</strong></span>
+            <span class="text-slate-300"><span data-i18n="pkg_lbl">Gói:</span> <strong id="cashLabel" class="text-amber-400">10.000 Cash</strong></span>
             <div class="flex items-center gap-2">
-              <button class="stepper-btn" onclick="adjustCashMult(-1)">-</button>
-              <button class="stepper-btn" onclick="adjustCashMult(1)">+</button>
+              <button type="button" class="stepper-btn" onclick="adjustCashMult(-1)">-</button>
+              <button type="button" class="stepper-btn" onclick="adjustCashMult(1)">+</button>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span id="cashPriceText" class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addCashMultToCart()">
+            <button type="button" class="toggle-select-btn" data-toggle-key="ev_cash" onclick="toggleCashMultSelection()">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1791,62 +1930,81 @@ Facebook:Facebook.com/redkai67
       <div class="callout-card">
         <span class="text-amber-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
         <div>
-          <strong class="block mb-1">LƯU Ý (EVADE)</strong>
-          Thời gian hoàn thành có thể thay đổi tùy theo tình trạng tài khoản và lượng đơn hàng. Mong khách hàng thông cảm và kiên nhẫn chờ đợi!
+          <strong class="block mb-1" data-i18n="ev_note_head">LƯU Ý (EVADE)</strong>
+          <span data-i18n="ev_note_body">Thời gian hoàn thành có thể thay đổi tùy theo tình trạng tài khoản và lượng đơn hàng. Mong khách hàng thông cảm và kiên nhẫn chờ đợi!</span>
         </div>
       </div>
     </section>
 
-    <!-- ==================== TRANG 4: TÚI MÙ, VPN & CHƠI CHUNG ==================== -->
+    <!-- ==================== PAGE 4: TÚI MÙ, VPN & CHƠI CHUNG ==================== -->
     <section id="servicePage4" class="page-panel">
       <div class="hero-panel">
         <div class="hero-eyebrow">
           <span class="hero-dot"></span>
-          <span>TRANG 4 • TÀI KHOẢN & TRÒ CHƠI</span>
+          <span data-i18n="p4_eyebrow">TRANG 4 • TÀI KHOẢN &amp; TRÒ CHƠI</span>
         </div>
-        <h1 class="hero-title">
-          Túi mù, VPN &amp; <span class="text-amber-400">Chơi chung</span>
+        <h1 class="hero-title" data-i18n="p4_title">
+          Túi mù, VPN &amp; Chơi chung
         </h1>
-        <div class="hero-sub-badge">TÚI MÙ BLOX FRUIT &amp; STEAL AN EGG • TREO VPN • CHƠI CHUNG</div>
-        <p class="hero-desc">
-          Chọn mức giá túi mù, gói treo VPN chuyển vùng VNG sang Quốc tế hoặc dịch vụ thuê chơi game chung.
+        <div class="hero-sub-badge" data-i18n="p4_subbadge">TÚI MÙ BLOX FRUIT &amp; STEAL AN EGG • TREO VPN • CHƠI CHUNG</div>
+        <p class="hero-desc" data-i18n="p4_desc">
+          Xem trạng thái kho túi mù, chọn gói treo VPN chuyển vùng VNG sang Quốc tế hoặc dịch vụ thuê chơi game chung.
         </p>
       </div>
 
-      <!-- I. TÚI MÙ -->
-      <div class="section-head">
-        <span class="roman-tag">I</span>
-        <h2>TÚI MÙ</h2>
+      <!-- I. TÚI MÙ (OUT OF STOCK: 0) -->
+      <div class="section-head" style="justify-content: space-between; flex-wrap: wrap;">
+        <div class="flex items-center gap-2.5">
+          <span class="roman-tag">I</span>
+          <h2 data-i18n="p4_sec_1">TÚI MÙ</h2>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/40 text-rose-300 text-xs font-extrabold tracking-wide" data-i18n="bag_all_stock_zero">
+          Tất cả túi mù tồn kho : 0
+        </span>
+      </div>
+
+      <div class="callout-card danger-left" style="margin-top: 0; margin-bottom: 14px;">
+        <span class="text-rose-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
+        <div>
+          <strong class="block text-rose-200" data-i18n="bag_all_stock_zero">Tất cả túi mù tồn kho : 0</strong>
+          <span class="text-xs text-rose-300/90" data-i18n="bag_out_of_stock_sub">Hiện tại toàn bộ túi mù đã hết hàng (Tồn kho: 0), tạm ngưng nhận đơn túi mù.</span>
+        </div>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card">
+        <div class="svc-row-card opacity-75">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-gift"/></svg></div>
             <div>
-              <div class="svc-title-txt">Túi mù Blox Fruit</div>
-              <div class="svc-desc-txt text-rose-300 font-semibold">LƯU Ý KHÔNG CÓ TRÁI VĨNH VIỄN</div>
+              <div class="svc-title-txt">
+                <span data-i18n="bag_bf_title">Túi mù Blox Fruit</span>
+                <span class="px-2 py-0.5 rounded-full bg-rose-500/20 border border-rose-500/40 text-rose-300 text-[11px] font-extrabold" data-i18n="stock_zero_badge">Tồn kho: 0</span>
+              </div>
+              <div class="svc-desc-txt text-rose-300 font-semibold" data-i18n="bag_bf_note">LƯU Ý KHÔNG CÓ TRÁI VĨNH VIỄN</div>
             </div>
           </div>
           <div class="tier-row-3">
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Blox Fruit (20k)', 20000)">20k</button>
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Blox Fruit (50k)', 50000)">50k</button>
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Blox Fruit (70k)', 70000)">70k</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">20K</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">50K</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">70K</button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card opacity-75">
           <div class="svc-main-line">
             <div class="svc-icon-box violet"><svg width="22" height="22"><use href="#ico-egg"/></svg></div>
             <div>
-              <div class="svc-title-txt">Túi mù Steal an Egg</div>
-              <div class="svc-desc-txt text-rose-300 font-semibold">LƯU Ý KHÔNG CÓ NẠP BẤT KỲ ROBUX NÀO</div>
+              <div class="svc-title-txt">
+                <span data-i18n="bag_sae_title">Túi mù Steal an Egg</span>
+                <span class="px-2 py-0.5 rounded-full bg-rose-500/20 border border-rose-500/40 text-rose-300 text-[11px] font-extrabold" data-i18n="stock_zero_badge">Tồn kho: 0</span>
+              </div>
+              <div class="svc-desc-txt text-rose-300 font-semibold" data-i18n="bag_sae_note">LƯU Ý KHÔNG CÓ NẠP BẤT KỲ ROBUX NÀO</div>
             </div>
           </div>
           <div class="tier-row-3">
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Steal an Egg (20k)', 20000)">20k</button>
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Steal an Egg (50k)', 50000)">50k</button>
-            <button class="tier-pick-btn" onclick="addServiceToCart('Túi mù Steal an Egg (70k)', 70000)">70k</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">20K</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">50K</button>
+            <button type="button" disabled class="tier-pick-btn opacity-45 cursor-not-allowed pointer-events-none line-through" aria-disabled="true">70K</button>
           </div>
         </div>
       </div>
@@ -1854,73 +2012,73 @@ Facebook:Facebook.com/redkai67
       <!-- II. TREO VPN ĐỂ VNG QUA QUỐC TẾ -->
       <div class="section-head">
         <span class="roman-tag">II</span>
-        <h2>TREO VPN ĐỂ VNG QUA QUỐC TẾ</h2>
+        <h2 data-i18n="p4_sec_2">TREO VPN ĐỂ VNG QUA QUỐC TẾ</h2>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="vpn_7d">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-globe"/></svg></div>
             <div>
-              <div class="svc-title-txt">Treo 7 ngày</div>
-              <div class="svc-desc-txt">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
+              <div class="svc-title-txt" data-i18n="vpn_7d_title">Treo 7 ngày</div>
+              <div class="svc-desc-txt" data-i18n="vpn_desc">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
-              <span class="price-big">20k</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
+              <span class="price-big">20K</span> <span class="price-vnd-paren">(20.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Treo VPN để VNG qua Quốc tế: 7 ngày', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="vpn_7d" onclick="toggleServiceSelection('vpn_7d', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="vpn_14d">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-globe"/></svg></div>
             <div>
-              <div class="svc-title-txt">Treo 2 tuần</div>
-              <div class="svc-desc-txt">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
+              <div class="svc-title-txt" data-i18n="vpn_14d_title">Treo 2 tuần</div>
+              <div class="svc-desc-txt" data-i18n="vpn_desc">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
-              <span class="price-big">40k</span> <span class="price-vnd-paren">(40.000 VNĐ)</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
+              <span class="price-big">40K</span> <span class="price-vnd-paren">(40.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Treo VPN để VNG qua Quốc tế: 2 tuần', 40000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="vpn_14d" onclick="toggleServiceSelection('vpn_14d', 40000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card card-highlight" style="grid-column: 1 / -1;">
+        <div class="svc-row-card card-highlight" style="grid-column: 1 / -1;" data-card-key="vpn_custom">
           <div class="svc-main-line">
             <div class="svc-icon-box warm"><svg width="22" height="22"><use href="#ico-globe"/></svg></div>
             <div>
-              <div class="svc-title-txt">Tùy chỉnh số tuần treo (+20k mỗi 7 ngày)</div>
-              <div class="svc-desc-txt">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
+              <div class="svc-title-txt" data-i18n="vpn_custom_title">Tùy chỉnh số tuần treo (+20k mỗi 7 ngày)</div>
+              <div class="svc-desc-txt" data-i18n="vpn_desc">Giá sẽ tăng lên +20k mỗi 7 ngày</div>
             </div>
           </div>
           <div class="stepper-bar">
-            <span class="text-slate-300">Thời gian: <strong id="vpnWeekLabel" class="text-amber-400">3 tuần (21 ngày)</strong></span>
+            <span class="text-slate-300"><span data-i18n="duration_lbl">Thời gian:</span> <strong id="vpnWeekLabel" class="text-amber-400">3 tuần (21 ngày)</strong></span>
             <div class="flex items-center gap-2">
-              <button class="stepper-btn" onclick="adjustVpnWeeks(-1)">-</button>
-              <button class="stepper-btn" onclick="adjustVpnWeeks(1)">+</button>
+              <button type="button" class="stepper-btn" onclick="adjustVpnWeeks(-1)">-</button>
+              <button type="button" class="stepper-btn" onclick="adjustVpnWeeks(1)">+</button>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
-              <span id="vpnPriceLabel" class="price-big">60k</span> <span id="vpnVndLabel" class="price-vnd-paren">(60.000 VNĐ)</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
+              <span id="vpnPriceLabel" class="price-big">60K</span> <span id="vpnVndLabel" class="price-vnd-paren">(60.000 VNĐ)</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addVpnWeeksToCart()">
+            <button type="button" class="toggle-select-btn" data-toggle-key="vpn_custom" onclick="toggleVpnWeeksSelection()">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1928,55 +2086,55 @@ Facebook:Facebook.com/redkai67
 
       <div class="callout-card danger-left">
         <span class="text-rose-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
-        <div><strong>LƯU Ý TỶ LỆ THÀNH CÔNG THẤP ~14%-20%~</strong></div>
+        <div><strong data-i18n="vpn_warn">LƯU Ý TỶ LỆ THÀNH CÔNG THẤP ~14%-20%~</strong></div>
       </div>
 
       <!-- III. DỊCH VỤ THUÊ CHƠI GAME CHUNG -->
       <div class="section-head" style="margin-top: 28px;">
         <span class="roman-tag">III</span>
-        <h2>DỊCH VỤ THUÊ CHƠI GAME CHUNG</h2>
+        <h2 data-i18n="p4_sec_3">DỊCH VỤ THUÊ CHƠI GAME CHUNG</h2>
       </div>
 
       <div class="service-column two-col-desktop">
-        <div class="svc-row-card">
+        <div class="svc-row-card" data-card-key="coop_1h">
           <div class="svc-main-line">
             <div class="svc-icon-box"><svg width="22" height="22"><use href="#ico-gamepad"/></svg></div>
             <div>
-              <div class="svc-title-txt">I. Bảng giá — 1 giờ liên tục</div>
-              <div class="svc-desc-txt">Thuê chơi game chung 1 giờ liên tục</div>
+              <div class="svc-title-txt" data-i18n="coop_1h_title">I. Bảng giá — 1 giờ liên tục</div>
+              <div class="svc-desc-txt" data-i18n="coop_1h_desc">Thuê chơi game chung 1 giờ liên tục</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">20.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Thuê chơi game chung: 1 giờ liên tục', 20000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="coop_1h" onclick="toggleServiceSelection('coop_1h', 20000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
 
-        <div class="svc-row-card card-highlight">
+        <div class="svc-row-card card-highlight" data-card-key="coop_3h">
           <div class="svc-main-line">
             <div class="svc-icon-box emerald"><svg width="22" height="22"><use href="#ico-gamepad"/></svg></div>
             <div>
               <div class="svc-title-txt">
-                I. Bảng giá — 3 giờ liên tục
-                <span class="pill-tag-success">TIẾT KIỆM 20K</span>
+                <span data-i18n="coop_3h_title">I. Bảng giá — 3 giờ liên tục</span>
+                <span class="pill-tag-success" data-i18n="tag_save_20k">TIẾT KIỆM 20K</span>
               </div>
-              <div class="svc-desc-txt">Thuê chơi game chung 3 giờ liên tục</div>
+              <div class="svc-desc-txt" data-i18n="coop_3h_desc">Thuê chơi game chung 3 giờ liên tục</div>
             </div>
           </div>
           <div class="svc-footer-line">
             <div>
-              <span class="price-caption">GIÁ DỊCH VỤ</span>
+              <span class="price-caption" data-i18n="price_caption">GIÁ DỊCH VỤ</span>
               <span class="price-big">40.000 VNĐ</span>
             </div>
-            <button class="add-to-cart-pill" onclick="addServiceToCart('Thuê chơi game chung: 3 giờ liên tục (TIẾT KIỆM 20K)', 40000)">
+            <button type="button" class="toggle-select-btn" data-toggle-key="coop_3h" onclick="toggleServiceSelection('coop_3h', 40000)">
               <svg width="15" height="15"><use href="#ico-cart"/></svg>
-              <span data-i18n="add_to_cart">Thêm vào giỏ hàng</span>
+              <span class="btn-label" data-i18n="select_pkg">Chọn gói</span>
             </button>
           </div>
         </div>
@@ -1985,32 +2143,44 @@ Facebook:Facebook.com/redkai67
       <div class="callout-card">
         <span class="text-amber-400 shrink-0 mt-0.5"><svg width="19" height="19"><use href="#ico-alert"/></svg></span>
         <div>
-          <strong class="block mb-1">II. QUY ĐỊNH DỊCH VỤ</strong>
+          <strong class="block mb-1" data-i18n="coop_rules_head">II. QUY ĐỊNH DỊCH VỤ</strong>
           <ul class="list-disc pl-4 space-y-1">
-            <li>Thời gian thuê được tính liên tục kể từ khi bắt đầu chơi.</li>
-            <li>Shop không nhận yêu cầu chơi liên tục quá 3 giờ.</li>
-            <li>Thời gian chơi cần tuân thủ quy định của nền tảng và các quy định pháp luật hiện hành.</li>
+            <li data-i18n="coop_rule_1">Thời gian thuê được tính liên tục kể từ khi bắt đầu chơi.</li>
+            <li data-i18n="coop_rule_2">Shop không nhận yêu cầu chơi liên tục quá 3 giờ.</li>
+            <li data-i18n="coop_rule_3">Thời gian chơi cần tuân thủ quy định của nền tảng và các quy định pháp luật hiện hành.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ==================== CART & ORDER GENERATOR ==================== -->
-    <section id="orderBuilderSection" class="order-panel">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+    <footer class="mt-10 pt-5 border-t border-slate-800/80 text-center text-xs text-slate-400 space-y-1">
+      <div class="font-bold text-slate-300">redKAI Rshop — Facebook: facebook.com/redkai67 • TikTok: @levutientruong</div>
+      <div data-i18n="footer_thanks">Cảm ơn khách hàng đã tin tưởng và sử dụng dịch vụ của redKAI Rshop!</div>
+    </footer>
+  </main>
+
+  <!-- ==================== SLIDE-UP CART & ORDER DRAWER ==================== -->
+  <div id="cartDrawerBackdrop" class="drawer-backdrop" onclick="if (event.target === this) closeCartDrawer()">
+    <div class="drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="drawerHeading">
+      <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-700/70">
         <div class="flex items-center gap-2">
           <span class="text-amber-400"><svg width="20" height="20"><use href="#ico-cart"/></svg></span>
-          <h2 class="text-base sm:text-lg font-black text-amber-300 uppercase tracking-wide" data-i18n="order_heading">
+          <h2 id="drawerHeading" class="text-base sm:text-lg font-black text-amber-300 uppercase tracking-wide" data-i18n="order_heading">
             Giỏ hàng &amp; Tạo đơn hàng
           </h2>
         </div>
-        <button class="add-to-cart-pill text-rose-300 border-rose-500/30 hover:bg-rose-600" onclick="clearCartList()">
-          <svg width="14" height="14"><use href="#ico-trash"/></svg>
-          <span data-i18n="clear_all">Xóa tất cả</span>
-        </button>
+        <div class="flex items-center gap-2">
+          <button type="button" class="toggle-select-btn text-rose-300 border-rose-500/30 hover:bg-rose-600 hover:text-white py-1.5 px-3 text-xs" onclick="clearCartList()">
+            <svg width="13" height="13"><use href="#ico-trash"/></svg>
+            <span data-i18n="clear_all">Xóa tất cả</span>
+          </button>
+          <button type="button" class="stepper-btn" onclick="closeCartDrawer()" aria-label="Close">
+            <svg width="16" height="16"><use href="#ico-close"/></svg>
+          </button>
+        </div>
       </div>
 
-      <div id="cartItemsList" class="space-y-2 mb-4"></div>
+      <div id="cartItemsList" class="space-y-2 mb-4 max-h-52 overflow-y-auto pr-1"></div>
 
       <div class="flex items-center justify-between py-3 border-t border-slate-700/70">
         <span class="text-sm font-bold text-slate-300" data-i18n="total_label">Tổng cộng:</span>
@@ -2022,45 +2192,44 @@ Facebook:Facebook.com/redkai67
           Phương thức thanh toán
         </div>
         <div class="pay-choice-grid">
-          <button type="button" class="pay-choice-btn active" onclick="choosePayment(this, 'Thẻ cào Viettel')">
+          <button type="button" class="pay-choice-btn active" onclick="choosePayment(this, 'viettel')">
             <svg width="15" height="15"><use href="#ico-card"/></svg>
-            <span>Thẻ cào Viettel</span>
+            <span data-i18n="pay_viettel">Thẻ cào Viettel</span>
           </button>
-          <button type="button" class="pay-choice-btn" onclick="choosePayment(this, 'Thẻ Zing')">
+          <button type="button" class="pay-choice-btn" onclick="choosePayment(this, 'zing')">
             <svg width="15" height="15"><use href="#ico-card"/></svg>
-            <span>Thẻ Zing</span>
+            <span data-i18n="pay_zing">Thẻ Zing</span>
           </button>
-          <button type="button" class="pay-choice-btn" onclick="choosePayment(this, 'Xu TikTok (giá không cố định nhắn riêng với shop để hỗ trợ)')">
+          <button type="button" class="pay-choice-btn" onclick="choosePayment(this, 'tiktok')">
             <svg width="15" height="15"><use href="#ico-tiktok"/></svg>
-            <span>Xu TikTok</span>
+            <span data-i18n="pay_tiktok">Xu TikTok</span>
           </button>
         </div>
-        <p class="text-xs font-semibold text-amber-300 mt-2">
+        <p class="text-xs font-semibold text-amber-300 mt-2" data-i18n="pay_tiktok_note">
           Xu TikTok: (giá không cố định nhắn riêng với shop để hỗ trợ)
         </p>
       </div>
 
       <div class="mt-4">
-        <textarea id="orderMessageBox" class="order-box-area" readonly placeholder="Nội dung đơn hàng sẽ tự động tạo tại đây..."></textarea>
+        <textarea id="orderMessageBox" class="order-box-area" readonly></textarea>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-3">
         <button type="button" class="stack-btn btn-fire justify-center" onclick="createAndCopyOrder()">
           <svg width="16" height="16"><use href="#ico-copy"/></svg>
           <span data-i18n="copy_order_btn">Tạo đơn &amp; Sao chép</span>
         </button>
-        <a href="https://www.tiktok.com/@levutientruong" target="_blank" rel="noopener" class="action-chip justify-center h-auto py-3 rounded-xl font-extrabold">
+        <a href="https://facebook.com/redkai67" target="_blank" rel="noopener noreferrer" class="action-chip facebook-chip justify-center h-auto py-3 rounded-xl font-extrabold">
+          <svg width="16" height="16"><use href="#ico-facebook"/></svg>
+          <span data-i18n="open_fb_btn">Mở Facebook</span>
+        </a>
+        <a href="https://www.tiktok.com/@levutientruong" target="_blank" rel="noopener noreferrer" class="action-chip justify-center h-auto py-3 rounded-xl font-extrabold">
           <svg width="16" height="16" class="text-amber-400"><use href="#ico-tiktok"/></svg>
-          <span>TikTok @levutientruong</span>
+          <span data-i18n="open_tt_btn">Mở TikTok</span>
         </a>
       </div>
-    </section>
-
-    <footer class="mt-8 pt-5 border-t border-slate-800/80 text-center text-xs text-slate-400 space-y-1">
-      <div class="font-bold text-slate-300">redKAI Rshop — TikTok: @levutientruong</div>
-      <div>Cảm ơn khách hàng đã tin tưởng và sử dụng dịch vụ của redKAI Rshop!</div>
-    </footer>
-  </main>
+    </div>
+  </div>
 
   <!-- ==================== FLOATING BOTTOM DOCK ==================== -->
   <div class="floating-dock">
@@ -2070,8 +2239,8 @@ Facebook:Facebook.com/redkai67
       </div>
       <div id="dockTotal" class="text-base font-black text-amber-400">0 VNĐ</div>
     </div>
-    <button type="button" class="stack-btn btn-fire py-2.5 px-4 text-sm" onclick="scrollToOrderSection()">
-      <span data-i18n="dock_btn">Tạo đơn</span>
+    <button type="button" class="stack-btn btn-fire py-2.5 px-4 text-sm" onclick="openCartDrawer()">
+      <span data-i18n="dock_btn">Xem &amp; Tạo đơn</span>
       <svg width="15" height="15"><use href="#ico-arrow-up"/></svg>
     </button>
   </div>
@@ -2079,15 +2248,15 @@ Facebook:Facebook.com/redkai67
   <script>
     let currentLang = 'vi';
     let isRobotPassed = false;
-    let cartItems = [];
-    let currentPayment = 'Thẻ cào Viettel';
+    let cartItems = []; // { key, price, mult }
+    let currentPaymentKey = 'viettel';
 
-    // Bội số các gói tùy chỉnh
+    // Stepper multipliers
     let speedMultiplier = 1; // 100B = 20k
-    let daysMultiplier = 1;  // 100 Days = 20.000 VNĐ
-    let winMultiplier = 1;   // 50 Win = 20.000 VNĐ
-    let cashMultiplier = 1;  // 10.000 Cash = 20.000 VNĐ
-    let vpnWeekCount = 3;    // 3 tuần = 60k (+20k mỗi 7 ngày)
+    let daysMultiplier = 1;  // 100 Days = 20,000 VND
+    let winMultiplier = 1;   // 50 Win = 20,000 VND
+    let cashMultiplier = 1;  // 10,000 Cash = 20,000 VND
+    let vpnWeekCount = 3;    // 3 weeks = 60k (+20k per 7 days)
 
     function formatCurrencyVND(amount) {
       return amount.toLocaleString('vi-VN') + ' VNĐ';
@@ -2101,10 +2270,10 @@ Facebook:Facebook.com/redkai67
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => {
         banner.style.display = 'none';
-      }, 2400);
+      }, 2200);
     }
 
-    // ==================== LUỒNG MỞ ĐẦU 3 BƯỚC ====================
+    // ==================== 3-STEP ONBOARDING ====================
     function handleRobotVerify() {
       if (isRobotPassed) return;
       const tile = document.getElementById('robotTile');
@@ -2118,7 +2287,7 @@ Facebook:Facebook.com/redkai67
         isRobotPassed = true;
         const nextBtn = document.getElementById('robotNextBtn');
         nextBtn.classList.remove('opacity-40', 'pointer-events-none');
-      }, 380);
+      }, 360);
     }
 
     function handleRobotNext() {
@@ -2159,53 +2328,53 @@ Facebook:Facebook.com/redkai67
         container.innerHTML = `
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
             <div class="font-extrabold text-amber-300 mb-0.5">Bước 1: Chọn danh mục dịch vụ</div>
-            <div class="text-slate-300">Chọn danh mục mà bạn muốn sử dụng.</div>
+            <div class="text-slate-300">Chọn danh mục game bạn muốn đặt trên thanh menu.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Bước 2: Chọn dịch vụ</div>
-            <div class="text-slate-300">Xem thông tin và giá tiền của dịch vụ. Sau đó nhấn nút thêm vào giỏ hàng.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Bước 2: Chọn hoặc bỏ chọn gói</div>
+            <div class="text-slate-300">Ấn <strong>Chọn gói</strong> để thêm vào đơn. Nếu đổi ý không lấy nữa, chỉ cần ấn lại vào nút <strong>Đã chọn</strong> trên gói đó để gỡ ra ngay.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Bước 3: Kiểm tra giỏ hàng</div>
-            <div class="text-slate-300">Kiểm tra lại các dịch vụ đã chọn và tổng tiền trước khi tạo đơn.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Bước 3: Mở giỏ hàng &amp; chọn thanh toán</div>
+            <div class="text-slate-300">Nhấn <strong>Xem &amp; Tạo đơn</strong> ở thanh dưới cùng, kiểm tra tổng tiền và chọn phương thức thanh toán (Thẻ Viettel, Thẻ Zing hoặc Xu TikTok).</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Bước 4: Tạo đơn hàng</div>
-            <div class="text-slate-300">Nhấn nút tạo đơn hàng, sau đó sao chép nội dung đơn hàng.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Bước 4: Sao chép nội dung đơn</div>
+            <div class="text-slate-300">Nhấn <strong>Tạo đơn &amp; Sao chép</strong> để tự động chép toàn bộ thông tin đơn hàng.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Bước 5: Gửi đơn cho shop</div>
-            <div class="text-slate-300">Mở TikTok, nhắn tin cho redKAI Rshop và gửi nội dung đơn hàng đã sao chép. Chờ shop xác nhận đơn.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Bước 5: Gửi đơn cho redKAI Rshop</div>
+            <div class="text-slate-300">Mở Facebook (<span class="text-sky-400 font-semibold">facebook.com/redkai67</span>) hoặc TikTok (<span class="text-amber-300 font-semibold">@levutientruong</span>), dán nội dung đơn đã sao chép và chờ shop xác nhận.</div>
           </div>
         `;
       } else {
         document.getElementById('guideTitleText').textContent = 'ORDER GUIDE – redKAI Rshop';
         container.innerHTML = `
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Step 1: Choose a service category</div>
-            <div class="text-slate-300">Select the category you want to use.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Step 1: Choose service category</div>
+            <div class="text-slate-300">Pick your game category from the top navigation bar.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Step 2: Select a service</div>
-            <div class="text-slate-300">Check the service details and price, then click Add to Cart.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Step 2: Toggle services on/off</div>
+            <div class="text-slate-300">Click <strong>Select</strong> once to add a package. Click <strong>Selected</strong> again anytime to unselect and remove it immediately.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Step 3: Review your cart</div>
-            <div class="text-slate-300">Review selected services and total amount before creating your order.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Step 3: Review cart &amp; payment</div>
+            <div class="text-slate-300">Tap <strong>View &amp; Create Order</strong> at the bottom, verify your total, and pick your payment method (Viettel Card, Zing Card, or TikTok Coins).</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Step 4: Create order</div>
-            <div class="text-slate-300">Click Create Order, then copy the order message.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Step 4: Copy formatted order</div>
+            <div class="text-slate-300">Click <strong>Create &amp; Copy Order</strong> to copy the generated order text.</div>
           </div>
           <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 border-l-4 border-l-amber-400 text-xs sm:text-sm">
-            <div class="font-extrabold text-amber-300 mb-0.5">Step 5: Send order to shop</div>
-            <div class="text-slate-300">Open TikTok, message redKAI Rshop (@levutientruong) with the copied order and wait for confirmation.</div>
+            <div class="font-extrabold text-amber-300 mb-0.5">Step 5: Send order to redKAI Rshop</div>
+            <div class="text-slate-300">Open Facebook (<span class="text-sky-400 font-semibold">facebook.com/redkai67</span>) or TikTok (<span class="text-amber-300 font-semibold">@levutientruong</span>), paste your order message, and wait for confirmation.</div>
           </div>
         `;
       }
     }
 
-    // ==================== NGÔN NGỮ VIE / ENG ====================
+    // ==================== 100% BILINGUAL DICTIONARY ====================
     const translations = {
       vi: {
         robot_title: 'Xác minh không phải robot',
@@ -2220,24 +2389,134 @@ Facebook:Facebook.com/redkai67
         page_4: 'Túi mù, VPN & Chơi chung',
         p1_eyebrow: 'TRANG 1 • DỊCH VỤ BLOX FRUITS UY TÍN',
         p1_subbadge: 'CÀY THUÊ – TÀI KHOẢN – DỊCH VỤ BLOX FRUITS',
-        p1_desc: 'Chọn các gói cày thuê Blox Fruits bên dưới hoặc chuyển nhanh sang các danh mục khác. Mọi dịch vụ được cộng tổng tiền tự động vào giỏ hàng.',
+        p1_desc: 'Chọn các gói cày thuê Blox Fruits bên dưới hoặc chuyển nhanh sang các danh mục khác. Ấn 1 lần để chọn gói, ấn lại lần nữa nếu muốn bỏ chọn.',
         btn_pick_now: 'Chọn Gói Cày Ngay',
-        btn_jump_p4: 'Túi mù, VPN & Chơi chung',
         bf_sec_1: 'DỊCH VỤ CÀY THUÊ',
         bf_sec_2: 'DỊCH VỤ NHIỀU GIÁ KHÁC NHAU',
+        bf_sec_3: 'TRÁI ÁC QUỶ RƯƠNG',
         price_caption: 'GIÁ DỊCH VỤ',
-        add_to_cart: 'Thêm vào giỏ hàng',
+        select_pkg: 'Chọn gói',
+        selected_pkg: 'Đã chọn',
+        tag_varies: 'TÙY LOẠI',
+        tag_need_boat: 'KHÁCH CẦN CÓ THUYỀN',
+        dm_for_quote: 'Nhắn riêng để shop hỗ trợ',
+        bf_lv1_title: 'Cày LV 1–1500',
+        bf_lv1_desc: 'Cày cấp nhanh từ Sea 1 lên Sea 3',
+        bf_lv2_title: 'Cày LV 1500–3000',
+        bf_lv2_desc: 'Cày cấp tốc độ cao tại Sea 3 (LV 1500–3000)',
+        bf_beli_title: '10M Beli',
+        bf_beli_desc: 'Cày đủ 10.000.000 Beli an toàn',
+        bf_frag_title: '10K F (Fragment)',
+        bf_frag_desc: 'Cày đủ 10.000 Fragment',
+        bf_v3_title: 'Mọi tộc V1–V3',
+        bf_v3_desc: 'Hỗ trợ nâng cấp mọi tộc từ V1 lên V3',
+        bf_v4_title: 'Mọi tộc V3–V4',
+        bf_v4_desc: 'Hỗ trợ thức tỉnh và nâng cấp tộc V3 lên V4',
+        bf_b10_title: 'Săn 10M Bounty',
+        bf_b10_desc: 'Cày săn Bounty đạt mốc 10M',
+        bf_b30_title: 'Lên 30M Bounty',
+        bf_b30_desc: 'Cày đạt mốc tối đa 30M Bounty',
+        bf_levi_title: 'Săn Levi 20 vảy',
+        bf_levi_desc: 'Săn Leviathan thu thập đủ 20 vảy',
+        bf_sword_title: 'Cày kiếm',
+        bf_melee_title: 'Cày võ & Full Thông Thạo',
+        bf_awake_title: 'Thức tỉnh trái',
+        bf_mastery_title: 'Cày điểm thông thạo trái',
+        bf_mastery_desc: 'Tùy loại trái, mức giá khác nhau (nhắn riêng để shop hỗ trợ)',
+        bf_ring_title: 'Raid nhẫn',
+        bf_ring_desc: 'Lưu ý: Khách hàng cần tự chuẩn bị thuyền để hỗ trợ Raid nhẫn (nhắn riêng để shop báo giá)',
+        bf_quote_desc: 'Giá tùy loại (nhắn riêng để shop hỗ trợ)',
+        bf_chest_note: 'Hiện tại kho chưa đủ hàng, shop chưa hỗ trợ dịch vụ này.',
+        p2_eyebrow: 'TRANG 2 • DỊCH VỤ STEAL AN EGG',
+        p2_title: 'Cày acc Steal an Egg',
+        p2_subbadge: 'TREO SPEED • CHỢ ĐEN • NGÔI SAO • SỰ KIỆN • INDEX',
+        p2_desc: 'Dịch vụ cày tài khoản Steal an Egg với mức giá rõ ràng cho từng gói treo và báo giá riêng cho sự kiện hoặc loại gậy Index.',
+        sae_sec_1: 'CÀY ACC STEAL AN EGG',
+        sae_sec_2: 'FARM SỰ KIỆN & INDEX (BÁO GIÁ RIÊNG)',
+        sae_speed_title: 'Treo Speed mỗi 100B',
+        sae_speed_desc: '20K / mỗi 100B (tùy loại máy chạy giá sẽ đổi)',
+        speed_lvl_lbl: 'Mức Speed:',
+        sae_bm_title: 'Treo chợ đen',
+        sae_bm_desc: 'Steal an Egg — Dịch vụ treo chợ đen',
+        sae_star_title: 'Treo ngôi sao',
+        sae_star_desc: 'Steal an Egg — Dịch vụ treo ngôi sao',
+        sae_event_title: 'Farm điểm sự kiện (tùy sự kiện)',
+        sae_event_desc: 'Giá khác nhau theo từng sự kiện',
+        sae_event_price: 'Giá khác nhau',
+        sae_index_title: 'Farm Index',
+        sae_index_desc: 'Tùy loại gậy',
+        sae_index_price: 'Tùy loại gậy',
+        p3_eyebrow: 'TRANG 3 • 99 NIGHTS IN THE FOREST & EVADE',
+        p3_subbadge: 'CÀY DAYS • KIM CƯƠNG • CHUỖI WIN • CẤP ĐỘ • CASH',
+        p3_desc: 'Bảng giá chi tiết dịch vụ cày thuê 99 Nights in the Forest và Evade, có bộ tăng giảm bội số gói tự động tính tiền.',
+        nn_sec_title: 'DỊCH VỤ 99 NIGHTS IN THE FOREST',
+        nn_days_title: 'I. Cày ngày (Days)',
+        nn_days_desc: '100 Days: 20.000 VNĐ • 200 Days: 40.000 VNĐ • 300 Days: 60.000 VNĐ. Mỗi 100 Days cộng thêm 20.000 VNĐ.',
+        pkg_lbl: 'Gói:',
+        nn_d50_title: 'II. Cày kim cương (Diamonds) — 50 Kim cương',
+        nn_d100_title: 'II. Cày kim cương (Diamonds) — 100 Kim cương',
+        nn_d150_title: 'II. Cày kim cương (Diamonds) — 150 Kim cương',
+        tag_best_deal: 'SIÊU ƯU ĐÃI',
+        nn_note_head: 'LƯU Ý (99 NIGHTS IN THE FOREST)',
+        nn_note_body: 'Thời gian hoàn thành dịch vụ có thể khá lâu vì shop hiện chỉ có 1 người cày, đồng thời người cày còn phải đi học. Mong khách hàng thông cảm và kiên nhẫn chờ đợi. Shop sẽ cố gắng hoàn thành đơn hàng trong khả năng sớm nhất!',
+        ev_sec_title: 'DỊCH VỤ EVADE',
+        ev_win_title: 'I. Cày chuỗi Win',
+        ev_win_desc: '50 chuỗi Win: 20.000 VNĐ • 100 chuỗi Win: 40.000 VNĐ • 150 chuỗi Win: 60.000 VNĐ. Mỗi 50 chuỗi Win cộng thêm 20.000 VNĐ.',
+        ev_lv1_title: 'II. Cày cấp độ (Level) — Level 1 -> 50',
+        ev_lv2_title: 'II. Cày cấp độ (Level) — Level 50 -> 80',
+        ev_lv3_title: 'II. Cày cấp độ (Level) — Level 80 -> 100',
+        ev_lv_desc: 'Evade — Cày cấp độ',
+        ev_cash_title: 'III. Cày tiền (Cash)',
+        ev_cash_desc: '10.000 Cash: 20.000 VNĐ • 20.000 Cash: 40.000 VNĐ • 30.000 Cash: 60.000 VNĐ. Mỗi 10.000 Cash cộng thêm 20.000 VNĐ.',
+        ev_note_head: 'LƯU Ý (EVADE)',
+        ev_note_body: 'Thời gian hoàn thành có thể thay đổi tùy theo tình trạng tài khoản và lượng đơn hàng. Mong khách hàng thông cảm và kiên nhẫn chờ đợi!',
+        p4_eyebrow: 'TRANG 4 • TÀI KHOẢN & TRÒ CHƠI',
+        p4_title: 'Túi mù, VPN & Chơi chung',
+        p4_subbadge: 'TÚI MÙ BLOX FRUIT & STEAL AN EGG • TREO VPN • CHƠI CHUNG',
+        p4_desc: 'Xem trạng thái kho túi mù, chọn gói treo VPN chuyển vùng VNG sang Quốc tế hoặc dịch vụ thuê chơi game chung.',
+        p4_sec_1: 'TÚI MÙ',
+        bag_all_stock_zero: 'Tất cả túi mù tồn kho : 0',
+        bag_out_of_stock_sub: 'Hiện tại toàn bộ túi mù đã hết hàng (Tồn kho: 0), tạm ngưng nhận đơn túi mù.',
+        stock_zero_badge: 'Tồn kho: 0',
+        bag_bf_title: 'Túi mù Blox Fruit',
+        bag_bf_note: 'LƯU Ý KHÔNG CÓ TRÁI VĨNH VIỄN',
+        bag_sae_title: 'Túi mù Steal an Egg',
+        bag_sae_note: 'LƯU Ý KHÔNG CÓ NẠP BẤT KỲ ROBUX NÀO',
+        p4_sec_2: 'TREO VPN ĐỂ VNG QUA QUỐC TẾ',
+        vpn_7d_title: 'Treo 7 ngày',
+        vpn_14d_title: 'Treo 2 tuần',
+        vpn_custom_title: 'Tùy chỉnh số tuần treo (+20k mỗi 7 ngày)',
+        vpn_desc: 'Giá sẽ tăng lên +20k mỗi 7 ngày',
+        duration_lbl: 'Thời gian:',
+        vpn_warn: 'LƯU Ý TỶ LỆ THÀNH CÔNG THẤP ~14%-20%~',
+        p4_sec_3: 'DỊCH VỤ THUÊ CHƠI GAME CHUNG',
+        coop_1h_title: 'I. Bảng giá — 1 giờ liên tục',
+        coop_1h_desc: 'Thuê chơi game chung 1 giờ liên tục',
+        coop_3h_title: 'I. Bảng giá — 3 giờ liên tục',
+        coop_3h_desc: 'Thuê chơi game chung 3 giờ liên tục',
+        tag_save_20k: 'TIẾT KIỆM 20K',
+        coop_rules_head: 'II. QUY ĐỊNH DỊCH VỤ',
+        coop_rule_1: 'Thời gian thuê được tính liên tục kể từ khi bắt đầu chơi.',
+        coop_rule_2: 'Shop không nhận yêu cầu chơi liên tục quá 3 giờ.',
+        coop_rule_3: 'Thời gian chơi cần tuân thủ quy định của nền tảng và các quy định pháp luật hiện hành.',
         order_heading: 'Giỏ hàng & Tạo đơn hàng',
         clear_all: 'Xóa tất cả',
         total_label: 'Tổng cộng:',
         pay_label: 'Phương thức thanh toán',
+        pay_viettel: 'Thẻ cào Viettel',
+        pay_zing: 'Thẻ Zing',
+        pay_tiktok: 'Xu TikTok',
+        pay_tiktok_note: 'Xu TikTok: (giá không cố định nhắn riêng với shop để hỗ trợ)',
         copy_order_btn: 'Tạo đơn & Sao chép',
+        open_fb_btn: 'Mở Facebook',
+        open_tt_btn: 'Mở TikTok',
+        footer_thanks: 'Cảm ơn khách hàng đã tin tưởng và sử dụng dịch vụ của redKAI Rshop!',
         dock_selected: 'Đã chọn',
-        dock_btn: 'Tạo đơn'
+        dock_btn: 'Xem & Tạo đơn'
       },
       en: {
         robot_title: 'Security Robot Check',
-        robot_sub: 'Please check the box below to continue.',
+        robot_sub: 'Please check the security box below to continue.',
         robot_label: 'I am not a robot',
         btn_continue: 'Continue',
         enter_shop_btn: 'Enter Main Shop',
@@ -2247,23 +2526,197 @@ Facebook:Facebook.com/redkai67
         page_3: '99 Nights & Evade',
         page_4: 'Mystery Bags, VPN & Co-op',
         p1_eyebrow: 'PAGE 1 • BLOX FRUITS SERVICES',
-        p1_subbadge: 'BOOSTING – ACCOUNTS – ROBLOX SERVICES',
-        p1_desc: 'Pick Blox Fruits services below or jump to another category. All selected items auto-calculate in your cart.',
+        p1_subbadge: 'BOOSTING – ACCOUNTS – BLOX FRUITS SERVICES',
+        p1_desc: 'Pick Blox Fruits boosting services below or switch categories. Click once to select a package, click again to unselect.',
         btn_pick_now: 'Pick Boosting Now',
-        btn_jump_p4: 'Mystery Bags, VPN & Co-op',
         bf_sec_1: 'BOOSTING SERVICES',
         bf_sec_2: 'CUSTOM PRICE SERVICES',
+        bf_sec_3: 'CHEST DEVIL FRUITS',
         price_caption: 'SERVICE PRICE',
-        add_to_cart: 'Add to cart',
+        select_pkg: 'Select',
+        selected_pkg: 'Selected',
+        tag_varies: 'VARIES',
+        tag_need_boat: 'CLIENT MUST PROVIDE BOAT',
+        dm_for_quote: 'DM shop for custom quote',
+        bf_lv1_title: 'Leveling LV 1–1500',
+        bf_lv1_desc: 'Fast leveling from Sea 1 to Sea 3',
+        bf_lv2_title: 'Leveling LV 1500–3000',
+        bf_lv2_desc: 'High-speed leveling in Sea 3 (LV 1500–3000)',
+        bf_beli_title: '10M Beli',
+        bf_beli_desc: 'Farm 10,000,000 Beli safely',
+        bf_frag_title: '10K F (Fragments)',
+        bf_frag_desc: 'Farm 10,000 Fragments',
+        bf_v3_title: 'Any Race V1–V3',
+        bf_v3_desc: 'Upgrade any race from V1 to V3',
+        bf_v4_title: 'Any Race V3–V4',
+        bf_v4_desc: 'Awaken and upgrade any race from V3 to V4',
+        bf_b10_title: '10M Bounty Hunt',
+        bf_b10_desc: 'Hunt Bounty up to 10M',
+        bf_b30_title: 'Reach 30M Bounty',
+        bf_b30_desc: 'Hunt Bounty up to max 30M',
+        bf_levi_title: 'Leviathan Hunt (20 Scales)',
+        bf_levi_desc: 'Hunt Leviathan to collect 20 scales',
+        bf_sword_title: 'Sword Grinding',
+        bf_melee_title: 'Fighting Styles & Full Mastery',
+        bf_awake_title: 'Fruit Awakening',
+        bf_mastery_title: 'Fruit Mastery Grinding',
+        bf_mastery_desc: 'Price varies by fruit type (DM shop for support)',
+        bf_ring_title: 'Ring Raid',
+        bf_ring_desc: 'Note: Client must provide a boat for Ring Raid (DM shop for quote)',
+        bf_quote_desc: 'Price varies by type (DM shop for support)',
+        bf_chest_note: 'Currently out of stock; this service is temporarily unavailable.',
+        p2_eyebrow: 'PAGE 2 • STEAL AN EGG SERVICES',
+        p2_title: 'Steal an Egg Account Grinding',
+        p2_subbadge: 'AFK SPEED • BLACK MARKET • STARS • EVENTS • INDEX',
+        p2_desc: 'Steal an Egg account boosting with transparent AFK rates and custom quotes for events or Index rods.',
+        sae_sec_1: 'STEAL AN EGG ACCOUNT GRINDING',
+        sae_sec_2: 'EVENT & INDEX FARMING (CUSTOM QUOTE)',
+        sae_speed_title: 'AFK Speed per 100B',
+        sae_speed_desc: '20K per 100B (price varies depending on running device)',
+        speed_lvl_lbl: 'Speed Amount:',
+        sae_bm_title: 'AFK Black Market',
+        sae_bm_desc: 'Steal an Egg — Black Market AFK service',
+        sae_star_title: 'AFK Stars',
+        sae_star_desc: 'Steal an Egg — Star AFK farming service',
+        sae_event_title: 'Event Points Farming (varies by event)',
+        sae_event_desc: 'Different pricing depending on the event',
+        sae_event_price: 'Varies by event',
+        sae_index_title: 'Index Farming',
+        sae_index_desc: 'Varies by rod type',
+        sae_index_price: 'Varies by rod',
+        p3_eyebrow: 'PAGE 3 • 99 NIGHTS IN THE FOREST & EVADE',
+        p3_subbadge: 'DAYS GRIND • DIAMONDS • WIN STREAKS • LEVELS • CASH',
+        p3_desc: 'Complete pricing for 99 Nights in the Forest and Evade with multi-pack steppers.',
+        nn_sec_title: '99 NIGHTS IN THE FOREST SERVICES',
+        nn_days_title: 'I. Days Grinding',
+        nn_days_desc: '100 Days: 20,000 VND • 200 Days: 40,000 VND • 300 Days: 60,000 VND. +20,000 VND per 100 Days.',
+        pkg_lbl: 'Package:',
+        nn_d50_title: 'II. Diamonds Grinding — 50 Diamonds',
+        nn_d100_title: 'II. Diamonds Grinding — 100 Diamonds',
+        nn_d150_title: 'II. Diamonds Grinding — 150 Diamonds',
+        tag_best_deal: 'BEST VALUE',
+        nn_note_head: 'NOTICE (99 NIGHTS IN THE FOREST)',
+        nn_note_body: 'Completion time may take a while as the shop currently has only 1 grinder who also attends school. Thank you for your patience and understanding—we will finish your order as soon as possible!',
+        ev_sec_title: 'EVADE SERVICES',
+        ev_win_title: 'I. Win Streak Grinding',
+        ev_win_desc: '50 Win Streak: 20,000 VND • 100 Win Streak: 40,000 VND • 150 Win Streak: 60,000 VND. +20,000 VND per 50 Wins.',
+        ev_lv1_title: 'II. Level Grinding — Level 1 -> 50',
+        ev_lv2_title: 'II. Level Grinding — Level 50 -> 80',
+        ev_lv3_title: 'II. Level Grinding — Level 80 -> 100',
+        ev_lv_desc: 'Evade — Level Grinding',
+        ev_cash_title: 'III. Cash Grinding',
+        ev_cash_desc: '10,000 Cash: 20,000 VND • 20,000 Cash: 40,000 VND • 30,000 Cash: 60,000 VND. +20,000 VND per 10,000 Cash.',
+        ev_note_head: 'NOTICE (EVADE)',
+        ev_note_body: 'Completion time may vary depending on account status and order queue. Thank you for your patience!',
+        p4_eyebrow: 'PAGE 4 • ACCOUNTS & CO-OP',
+        p4_title: 'Mystery Bags, VPN & Co-op',
+        p4_subbadge: 'BLOX FRUIT & STEAL AN EGG MYSTERY BAGS • VPN • CO-OP PLAY',
+        p4_desc: 'Check mystery bag inventory status, choose VNG-to-Global VPN hosting, or book co-op play sessions with the shop.',
+        p4_sec_1: 'MYSTERY BAGS',
+        bag_all_stock_zero: 'All mystery bags stock : 0',
+        bag_out_of_stock_sub: 'All mystery bags are currently out of stock (Stock: 0) and unavailable for ordering.',
+        stock_zero_badge: 'Stock: 0',
+        bag_bf_title: 'Blox Fruit Mystery Bag',
+        bag_bf_note: 'NOTE: NO PERMANENT FRUITS INCLUDED',
+        bag_sae_title: 'Steal an Egg Mystery Bag',
+        bag_sae_note: 'NOTE: NO ROBUX TOP-UP INCLUDED',
+        p4_sec_2: 'VPN HOSTING (VNG TO GLOBAL)',
+        vpn_7d_title: '7-Day Hosting',
+        vpn_14d_title: '2-Week Hosting (14 Days)',
+        vpn_custom_title: 'Custom Weeks Hosting (+20k per 7 days)',
+        vpn_desc: 'Price increases by +20k every 7 days',
+        duration_lbl: 'Duration:',
+        vpn_warn: 'WARNING: LOW SUCCESS RATE ~14%-20%~',
+        p4_sec_3: 'CO-OP GAMEPLAY RENTAL',
+        coop_1h_title: 'I. Pricing — 1 Continuous Hour',
+        coop_1h_desc: 'Play together continuously for 1 hour',
+        coop_3h_title: 'I. Pricing — 3 Continuous Hours',
+        coop_3h_desc: 'Play together continuously for 3 hours',
+        tag_save_20k: 'SAVE 20K',
+        coop_rules_head: 'II. SERVICE RULES',
+        coop_rule_1: 'Rental time runs continuously from the moment gameplay starts.',
+        coop_rule_2: 'The shop does not accept continuous sessions exceeding 3 hours.',
+        coop_rule_3: 'Gameplay must comply with platform rules and applicable laws.',
         order_heading: 'Cart & Order Generator',
         clear_all: 'Clear all',
         total_label: 'Total:',
         pay_label: 'Payment method',
+        pay_viettel: 'Viettel Scratch Card',
+        pay_zing: 'Zing Card',
+        pay_tiktok: 'TikTok Coins',
+        pay_tiktok_note: 'TikTok Coins: (price is not fixed, DM shop directly for support)',
         copy_order_btn: 'Create & Copy Order',
+        open_fb_btn: 'Open Facebook',
+        open_tt_btn: 'Open TikTok',
+        footer_thanks: 'Thank you for trusting and using redKAI Rshop services!',
         dock_selected: 'Selected',
-        dock_btn: 'Create order'
+        dock_btn: 'View & Create Order'
       }
     };
+
+    // Bilingual display names for cart & order text
+    function getItemDisplayName(item) {
+      const vi = currentLang === 'vi';
+      const map = {
+        bf_lv1: vi ? 'Blox Fruits: Cày LV 1–1500 (Sea 1 lên Sea 3)' : 'Blox Fruits: Leveling LV 1–1500 (Sea 1 to Sea 3)',
+        bf_lv2: vi ? 'Blox Fruits: Cày LV 1500–3000 (Sea 3)' : 'Blox Fruits: Leveling LV 1500–3000 (Sea 3)',
+        bf_beli: 'Blox Fruits: 10M Beli',
+        bf_frag: vi ? 'Blox Fruits: 10K F (Fragment)' : 'Blox Fruits: 10K F (Fragments)',
+        bf_v3: vi ? 'Blox Fruits: Mọi tộc V1–V3' : 'Blox Fruits: Any Race V1–V3',
+        bf_v4: vi ? 'Blox Fruits: Mọi tộc V3–V4' : 'Blox Fruits: Any Race V3–V4',
+        bf_b10: vi ? 'Blox Fruits: Săn 10M Bounty' : 'Blox Fruits: 10M Bounty Hunt',
+        bf_b30: vi ? 'Blox Fruits: Lên 30M Bounty' : 'Blox Fruits: Reach 30M Bounty',
+        bf_levi: vi ? 'Blox Fruits: Săn Levi 20 vảy' : 'Blox Fruits: Leviathan Hunt (20 Scales)',
+        bf_sword: vi ? 'Blox Fruits: Cày kiếm (Giá tùy loại - nhắn riêng hỗ trợ)' : 'Blox Fruits: Sword Grinding (Varies - DM for quote)',
+        bf_melee: vi ? 'Blox Fruits: Cày võ & Full Thông Thạo (Giá tùy loại)' : 'Blox Fruits: Fighting Styles & Full Mastery (Varies)',
+        bf_awake: vi ? 'Blox Fruits: Thức tỉnh trái (Giá tùy loại - nhắn riêng hỗ trợ)' : 'Blox Fruits: Fruit Awakening (Varies - DM for quote)',
+        bf_mastery: vi ? 'Blox Fruits: Cày điểm thông thạo trái (Tùy loại trái)' : 'Blox Fruits: Fruit Mastery Grinding (Varies by fruit)',
+        bf_ring: vi ? 'Blox Fruits: Raid nhẫn (Khách cần có thuyền - báo giá riêng)' : 'Blox Fruits: Ring Raid (Client must provide boat - DM quote)',
+        sae_speed: vi
+          ? `Steal an Egg: Treo Speed ${item.mult * 100}B (tùy loại máy chạy giá sẽ đổi)`
+          : `Steal an Egg: AFK Speed ${item.mult * 100}B (varies by device)`,
+        sae_bm: vi ? 'Steal an Egg: Treo chợ đen' : 'Steal an Egg: AFK Black Market',
+        sae_star: vi ? 'Steal an Egg: Treo ngôi sao' : 'Steal an Egg: AFK Stars',
+        sae_event: vi ? 'Steal an Egg: Farm điểm sự kiện (tùy sự kiện - giá khác nhau)' : 'Steal an Egg: Event Points Farming (varies by event)',
+        sae_index: vi ? 'Steal an Egg: Farm Index (tùy loại gậy)' : 'Steal an Egg: Index Farming (varies by rod)',
+        nn_days: vi ? `99 Nights in the Forest: Cày ${item.mult * 100} Days` : `99 Nights in the Forest: ${item.mult * 100} Days Grind`,
+        nn_d50: vi ? '99 Nights in the Forest: 50 Kim cương' : '99 Nights in the Forest: 50 Diamonds',
+        nn_d100: vi ? '99 Nights in the Forest: 100 Kim cương' : '99 Nights in the Forest: 100 Diamonds',
+        nn_d150: vi ? '99 Nights in the Forest: 150 Kim cương (SIÊU ƯU ĐÃI)' : '99 Nights in the Forest: 150 Diamonds (BEST VALUE)',
+        ev_win: vi ? `Evade: Cày ${item.mult * 50} chuỗi Win` : `Evade: ${item.mult * 50} Win Streak`,
+        ev_lv1: 'Evade: Level 1 -> 50',
+        ev_lv2: 'Evade: Level 50 -> 80',
+        ev_lv3: 'Evade: Level 80 -> 100',
+        ev_cash: vi ? `Evade: Cày ${(item.mult * 10000).toLocaleString('vi-VN')} Cash` : `Evade: ${(item.mult * 10000).toLocaleString('en-US')} Cash`,
+        vpn_7d: vi ? 'Treo VPN để VNG qua Quốc tế: 7 ngày' : 'VPN Hosting (VNG to Global): 7 Days',
+        vpn_14d: vi ? 'Treo VPN để VNG qua Quốc tế: 2 tuần' : 'VPN Hosting (VNG to Global): 2 Weeks (14 Days)',
+        vpn_custom: vi
+          ? `Treo VPN để VNG qua Quốc tế: ${item.mult} tuần (${item.mult * 7} ngày)`
+          : `VPN Hosting (VNG to Global): ${item.mult} weeks (${item.mult * 7} days)`,
+        coop_1h: vi ? 'Thuê chơi game chung: 1 giờ liên tục' : 'Co-op Gameplay Rental: 1 Continuous Hour',
+        coop_3h: vi ? 'Thuê chơi game chung: 3 giờ liên tục (TIẾT KIỆM 20K)' : 'Co-op Gameplay Rental: 3 Continuous Hours (SAVE 20K)'
+      };
+      return map[item.key] || item.key;
+    }
+
+    function getPaymentDisplayText() {
+      const vi = currentLang === 'vi';
+      if (currentPaymentKey === 'viettel') return vi ? 'Thẻ cào Viettel' : 'Viettel Scratch Card';
+      if (currentPaymentKey === 'zing') return vi ? 'Thẻ Zing' : 'Zing Card';
+      return vi
+        ? 'Xu TikTok (giá không cố định nhắn riêng với shop để hỗ trợ)'
+        : 'TikTok Coins (price is not fixed, DM shop directly for support)';
+    }
+
+    function updateDynamicStepperLabels() {
+      const vi = currentLang === 'vi';
+      document.getElementById('daysLabel').textContent = `${daysMultiplier * 100} Days`;
+      document.getElementById('winLabel').textContent = vi ? `${winMultiplier * 50} chuỗi Win` : `${winMultiplier * 50} Win Streak`;
+      document.getElementById('cashLabel').textContent = `${(cashMultiplier * 10000).toLocaleString(vi ? 'vi-VN' : 'en-US')} Cash`;
+      document.getElementById('vpnWeekLabel').textContent = vi
+        ? `${vpnWeekCount} tuần (${vpnWeekCount * 7} ngày)`
+        : `${vpnWeekCount} weeks (${vpnWeekCount * 7} days)`;
+    }
 
     function setAppLanguage(lang) {
       currentLang = lang;
@@ -2283,18 +2736,23 @@ Facebook:Facebook.com/redkai67
         document.getElementById('askGuideDesc').textContent = 'Choose No to go straight to the shop or Yes to view the 5-step guide.';
         document.getElementById('btnAskNo').textContent = 'No';
         document.getElementById('btnAskYes').textContent = 'Yes';
+        document.getElementById('orderMessageBox').placeholder = 'Your formatted order will appear here...';
       } else {
         document.getElementById('askGuideHeading').textContent = 'Bạn có cần hướng dẫn đặt đơn không?';
         document.getElementById('askGuideDesc').textContent = 'Chọn Không để vào thẳng trang chính hoặc Có để xem hướng dẫn 5 bước.';
         document.getElementById('btnAskNo').textContent = 'Không';
         document.getElementById('btnAskYes').textContent = 'Có';
+        document.getElementById('orderMessageBox').placeholder = 'Nội dung đơn hàng sẽ tự động tạo tại đây...';
       }
 
+      updateDynamicStepperLabels();
+      syncAllToggleButtonStates();
+      renderFiveStepGuide();
       renderCartUI();
       updateOrderBox();
     }
 
-    // ==================== CHUYỂN 4 TRANG ====================
+    // ==================== 4-PAGE NAVIGATION ====================
     function switchServicePage(pageNum) {
       for (let i = 1; i <= 4; i++) {
         document.getElementById('servicePage' + i).classList.toggle('active', i === pageNum);
@@ -2303,11 +2761,73 @@ Facebook:Facebook.com/redkai67
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function scrollToOrderSection() {
-      document.getElementById('orderBuilderSection').scrollIntoView({ behavior: 'smooth' });
+    function openCartDrawer() {
+      document.getElementById('cartDrawerBackdrop').classList.add('open');
+      renderCartUI();
+      updateOrderBox();
     }
 
-    // ==================== BỘ ĐIỀU CHỈNH BỘI SỐ ====================
+    function closeCartDrawer() {
+      document.getElementById('cartDrawerBackdrop').classList.remove('open');
+    }
+
+    // ==================== TOGGLE SELECTION LOGIC (NO DUPLICATE STACKING) ====================
+    function syncAllToggleButtonStates() {
+      const selectedKeys = new Set(cartItems.map(item => item.key));
+
+      document.querySelectorAll('[data-card-key]').forEach(card => {
+        const key = card.getAttribute('data-card-key');
+        card.classList.toggle('is-selected', selectedKeys.has(key));
+      });
+
+      document.querySelectorAll('[data-toggle-key]').forEach(btn => {
+        const key = btn.getAttribute('data-toggle-key');
+        const isSelected = selectedKeys.has(key);
+        btn.classList.toggle('is-active', isSelected);
+
+        const iconUse = btn.querySelector('svg use');
+        const labelSpan = btn.querySelector('.btn-label');
+
+        if (isSelected) {
+          if (iconUse) iconUse.setAttribute('href', '#ico-check');
+          if (labelSpan) labelSpan.textContent = translations[currentLang].selected_pkg;
+        } else {
+          if (iconUse) iconUse.setAttribute('href', '#ico-cart');
+          if (labelSpan) labelSpan.textContent = translations[currentLang].select_pkg;
+        }
+      });
+    }
+
+    function toggleServiceSelection(key, price, mult = 1) {
+      const existingIdx = cartItems.findIndex(item => item.key === key);
+      if (existingIdx !== -1) {
+        // Already selected -> remove immediately
+        cartItems.splice(existingIdx, 1);
+        syncAllToggleButtonStates();
+        renderCartUI();
+        updateOrderBox();
+        showToast(currentLang === 'vi' ? 'Đã bỏ chọn gói dịch vụ' : 'Removed from selection');
+      } else {
+        // Not selected -> add single instance
+        cartItems.push({ key, price, mult });
+        syncAllToggleButtonStates();
+        renderCartUI();
+        updateOrderBox();
+        showToast(currentLang === 'vi' ? 'Đã chọn gói dịch vụ' : 'Package selected');
+      }
+    }
+
+    function updateSelectedMultiplierIfPresent(key, newPrice, newMult) {
+      const existing = cartItems.find(item => item.key === key);
+      if (existing) {
+        existing.price = newPrice;
+        existing.mult = newMult;
+        renderCartUI();
+        updateOrderBox();
+      }
+    }
+
+    // ==================== MULTIPLIER STEPPERS ====================
     function adjustSpeedMult(delta) {
       speedMultiplier = Math.max(1, speedMultiplier + delta);
       const amountB = speedMultiplier * 100;
@@ -2315,81 +2835,73 @@ Facebook:Facebook.com/redkai67
       document.getElementById('speedMultLabel').textContent = amountB + 'B';
       document.getElementById('speedMultPrice').textContent = kVal + 'K';
       document.getElementById('speedMultVnd').textContent = `(${formatCurrencyVND(kVal * 1000)})`;
+      updateSelectedMultiplierIfPresent('sae_speed', speedMultiplier * 20000, speedMultiplier);
     }
-    function addSpeedMultToCart() {
-      const amountB = speedMultiplier * 100;
-      addServiceToCart(`Steal an Egg: Treo Speed ${amountB}B (tùy loại máy chạy giá sẽ đổi)`, speedMultiplier * 20000);
+    function toggleSpeedMultSelection() {
+      toggleServiceSelection('sae_speed', speedMultiplier * 20000, speedMultiplier);
     }
 
     function adjustDaysMult(delta) {
       daysMultiplier = Math.max(1, daysMultiplier + delta);
-      const days = daysMultiplier * 100;
-      document.getElementById('daysLabel').textContent = days + ' Days';
+      updateDynamicStepperLabels();
       document.getElementById('daysPriceText').textContent = formatCurrencyVND(daysMultiplier * 20000);
+      updateSelectedMultiplierIfPresent('nn_days', daysMultiplier * 20000, daysMultiplier);
     }
-    function addDaysMultToCart() {
-      const days = daysMultiplier * 100;
-      addServiceToCart(`99 Nights in the Forest: Cày ${days} Days`, daysMultiplier * 20000);
+    function toggleDaysMultSelection() {
+      toggleServiceSelection('nn_days', daysMultiplier * 20000, daysMultiplier);
     }
 
     function adjustWinMult(delta) {
       winMultiplier = Math.max(1, winMultiplier + delta);
-      const wins = winMultiplier * 50;
-      document.getElementById('winLabel').textContent = wins + ' chuỗi Win';
+      updateDynamicStepperLabels();
       document.getElementById('winPriceText').textContent = formatCurrencyVND(winMultiplier * 20000);
+      updateSelectedMultiplierIfPresent('ev_win', winMultiplier * 20000, winMultiplier);
     }
-    function addWinMultToCart() {
-      const wins = winMultiplier * 50;
-      addServiceToCart(`Evade: Cày ${wins} chuỗi Win`, winMultiplier * 20000);
+    function toggleWinMultSelection() {
+      toggleServiceSelection('ev_win', winMultiplier * 20000, winMultiplier);
     }
 
     function adjustCashMult(delta) {
       cashMultiplier = Math.max(1, cashMultiplier + delta);
-      const cash = cashMultiplier * 10000;
-      document.getElementById('cashLabel').textContent = cash.toLocaleString('vi-VN') + ' Cash';
+      updateDynamicStepperLabels();
       document.getElementById('cashPriceText').textContent = formatCurrencyVND(cashMultiplier * 20000);
+      updateSelectedMultiplierIfPresent('ev_cash', cashMultiplier * 20000, cashMultiplier);
     }
-    function addCashMultToCart() {
-      const cash = cashMultiplier * 10000;
-      addServiceToCart(`Evade: Cày ${cash.toLocaleString('vi-VN')} Cash`, cashMultiplier * 20000);
+    function toggleCashMultSelection() {
+      toggleServiceSelection('ev_cash', cashMultiplier * 20000, cashMultiplier);
     }
 
     function adjustVpnWeeks(delta) {
       vpnWeekCount = Math.max(3, vpnWeekCount + delta);
-      const days = vpnWeekCount * 7;
       const kPrice = vpnWeekCount * 20;
-      document.getElementById('vpnWeekLabel').textContent = `${vpnWeekCount} tuần (${days} ngày)`;
-      document.getElementById('vpnPriceLabel').textContent = `${kPrice}k`;
+      updateDynamicStepperLabels();
+      document.getElementById('vpnPriceLabel').textContent = `${kPrice}K`;
       document.getElementById('vpnVndLabel').textContent = `(${formatCurrencyVND(kPrice * 1000)})`;
+      updateSelectedMultiplierIfPresent('vpn_custom', vpnWeekCount * 20000, vpnWeekCount);
     }
-    function addVpnWeeksToCart() {
-      addServiceToCart(`Treo VPN để VNG qua Quốc tế: ${vpnWeekCount} tuần (${vpnWeekCount * 7} ngày)`, vpnWeekCount * 20000);
-    }
-
-    // ==================== GIỎ HÀNG & TẠO ĐƠN ====================
-    function addServiceToCart(name, price) {
-      cartItems.push({ name, price });
-      renderCartUI();
-      updateOrderBox();
-      showToast(currentLang === 'vi' ? 'Đã thêm vào giỏ hàng' : 'Added to cart');
+    function toggleVpnWeeksSelection() {
+      toggleServiceSelection('vpn_custom', vpnWeekCount * 20000, vpnWeekCount);
     }
 
+    // ==================== CART & ORDER GENERATION ====================
     function removeCartItem(index) {
       cartItems.splice(index, 1);
+      syncAllToggleButtonStates();
       renderCartUI();
       updateOrderBox();
     }
 
     function clearCartList() {
       cartItems = [];
+      syncAllToggleButtonStates();
       renderCartUI();
       updateOrderBox();
     }
 
-    function choosePayment(btnEl, methodLabel) {
+    function choosePayment(btnEl, payKey) {
       document.querySelectorAll('.pay-choice-btn').forEach(b => b.classList.remove('active'));
       btnEl.classList.add('active');
-      currentPayment = methodLabel;
+      currentPaymentKey = payKey;
       updateOrderBox();
     }
 
@@ -2405,10 +2917,10 @@ Facebook:Facebook.com/redkai67
 
       if (cartItems.length === 0) {
         listEl.innerHTML = `
-          <div class="text-sm text-slate-400 py-2">
+          <div class="text-sm text-slate-400 py-3 text-center bg-slate-950/60 rounded-xl border border-slate-800/80">
             ${currentLang === 'vi'
-              ? 'Chưa có dịch vụ nào trong giỏ. Nhấn "Thêm vào giỏ hàng" trên các gói dịch vụ.'
-              : 'No services in cart yet. Click "Add to cart" on any service.'}
+              ? 'Chưa có gói nào được chọn. Nhấn "Chọn gói" trên dịch vụ bạn cần.'
+              : 'No packages selected yet. Click "Select" on any service you need.'}
           </div>
         `;
         totalEl.textContent = '0 VNĐ';
@@ -2429,10 +2941,10 @@ Facebook:Facebook.com/redkai67
         return `
           <div class="cart-entry">
             <div class="min-w-0 pr-2">
-              <div class="text-sm font-bold text-slate-100 truncate">${idx + 1}. ${item.name}</div>
+              <div class="text-sm font-bold text-slate-100 truncate">${idx + 1}. ${getItemDisplayName(item)}</div>
               <div class="text-xs font-bold text-amber-400 mt-0.5">${priceDisplay}</div>
             </div>
-            <button type="button" class="stepper-btn text-rose-300 hover:border-rose-400 shrink-0" onclick="removeCartItem(${idx})" title="Xóa">
+            <button type="button" class="stepper-btn text-rose-300 hover:border-rose-400 shrink-0" onclick="removeCartItem(${idx})" title="Remove">
               <svg width="14" height="14"><use href="#ico-trash"/></svg>
             </button>
           </div>
@@ -2451,32 +2963,44 @@ Facebook:Facebook.com/redkai67
         return;
       }
 
+      const vi = currentLang === 'vi';
       let sumVnd = 0;
       let hasCustomItem = false;
 
       const itemLines = cartItems.map((item, idx) => {
         sumVnd += item.price;
         if (item.price === 0) hasCustomItem = true;
-        const pricePart = item.price === 0 ? 'Nhắn riêng để shop hỗ trợ' : formatCurrencyVND(item.price);
-        return `${idx + 1}. ${item.name} — ${pricePart}`;
+        const pricePart = item.price === 0
+          ? (vi ? 'Nhắn riêng để shop hỗ trợ' : 'DM shop for quote')
+          : formatCurrencyVND(item.price);
+        return `${idx + 1}. ${getItemDisplayName(item)} — ${pricePart}`;
       }).join('\n');
 
-      const totalLine = formatCurrencyVND(sumVnd) + (hasCustomItem ? ' (+ gói báo giá riêng)' : '');
+      const totalLine = formatCurrencyVND(sumVnd) + (hasCustomItem ? (vi ? ' (+ gói báo giá riêng)' : ' (+ custom quote)') : '');
 
-      box.value =
-`redKAI Rshop — ĐƠN ĐẶT DỊCH VỤ
+      box.value = vi
+        ? `redKAI Rshop — ĐƠN ĐẶT DỊCH VỤ
 --------------------------------
 ${itemLines}
 --------------------------------
 Tổng tiền: ${totalLine}
-Phương thức thanh toán: ${currentPayment}
-Liên hệ TikTok: @levutientruong`;
+Phương thức thanh toán: ${getPaymentDisplayText()}
+Liên hệ Facebook: facebook.com/redkai67
+Liên hệ TikTok: @levutientruong`
+        : `redKAI Rshop — SERVICE ORDER
+--------------------------------
+${itemLines}
+--------------------------------
+Total: ${totalLine}
+Payment method: ${getPaymentDisplayText()}
+Contact Facebook: facebook.com/redkai67
+Contact TikTok: @levutientruong`;
     }
 
     function createAndCopyOrder() {
       const box = document.getElementById('orderMessageBox');
       if (cartItems.length === 0) {
-        showToast(currentLang === 'vi' ? 'Hãy chọn ít nhất 1 dịch vụ trước!' : 'Please select at least 1 service first!');
+        showToast(currentLang === 'vi' ? 'Hãy chọn ít nhất 1 gói dịch vụ trước!' : 'Please select at least 1 package first!');
         return;
       }
       updateOrderBox();
@@ -2497,9 +3021,8 @@ Liên hệ TikTok: @levutientruong`;
       showToast(currentLang === 'vi' ? 'Đã tạo & sao chép đơn hàng!' : 'Order created & copied!');
     }
 
-    // Khởi tạo trạng thái ban đầu
-    renderCartUI();
+    // Initialize default language and UI state
+    setAppLanguage('vi');
   </script>
 </body>
 </html>
-roblox:redKAI_GTSvie
